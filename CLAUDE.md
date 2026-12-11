@@ -1,5 +1,7 @@
 # The Last New Initiative
 
+**Every task starts by reading `README.md` and finishes by updating it.** The README holds the status of each chapter, open items and the work log. See its "Agents: start here, finish here" section.
+
 This is the `SLT_Book` branch: *The Last New Initiative: Stop doing the thinking for teachers* by Thomas Landy, the senior-leadership companion to *The Initiative Initiative* (Book 1, last full text at commit 77954a0). Target 30,000 to 35,000 words, five parts, 13 chapters, 6 appendices. This branch is a separate book and must never be merged back into Book 1's branch.
 
 The Markdown in `manuscript/` is the source of truth. Chapters currently hold their brief from the outline as a blockquote; draft over it and delete it. Files in `archive/` are frozen: never edit them or treat them as current. `archive/2026-12-11-slt-outline-import.docx` is the outline this branch was built from; `archive/2026-11-30-original-import.docx` is Book 1's source.
