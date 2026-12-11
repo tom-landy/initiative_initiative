@@ -1,15 +1,15 @@
-# The Initiative Initiative
+# The Last New Initiative
 
-Manuscript repo for *The Initiative Initiative: Stop doing the learning for students* by Thomas Landy. About 36,000 words, five parts, 15 chapters, 7 appendices.
+This is the `SLT_Book` branch: *The Last New Initiative: Stop doing the thinking for teachers* by Thomas Landy, the senior-leadership companion to *The Initiative Initiative* (Book 1, last full text at commit 77954a0). Target 30,000 to 35,000 words, five parts, 13 chapters, 6 appendices. This branch is a separate book and must never be merged back into Book 1's branch.
 
-The Markdown in `manuscript/` is the source of truth. `archive/2026-11-30-original-import.docx` is the Word file the repo was created from. It is frozen: never edit it or treat it as current.
+The Markdown in `manuscript/` is the source of truth. Chapters currently hold their brief from the outline as a blockquote; draft over it and delete it. Files in `archive/` are frozen: never edit them or treat them as current. `archive/2026-12-11-slt-outline-import.docx` is the outline this branch was built from; `archive/2026-11-30-original-import.docx` is Book 1's source.
 
 ## Layout
 
 ```
 book.txt                  reading order; the build follows this, not file names
 manuscript/
-  00-title.md, 01-introduction.md, 90-conclusion.md, references.md
+  00-title.md, 01-foreword.md, 02-introduction.md, 90-conclusion.md, references.md
   part-N-<name>/00-part-opener.md, chNN-<slug>.md
   appendices/appendix-X-<slug>.md
 notes/
@@ -40,7 +40,7 @@ Chapters refer to each other by number in prose ("chapter 7", "part one", "appen
 
 1. Rename the file and update `book.txt`.
 2. Update the `## Chapter N.` heading.
-3. `grep -rniE 'chapters? [0-9]+|part (one|two|three|four|five)|appendix [A-G]' manuscript` and fix every hit.
+3. `grep -rniE 'chapters? [0-9]+|part (one|two|three|four|five)|appendix [A-F]' manuscript` and fix every hit.
 4. Update `notes/outline.md`.
 
 Restructuring is a single-agent task. Do not run it in parallel with other work.
@@ -53,12 +53,12 @@ Taken from the existing text. Match it.
 - No em dashes or en dashes. Use commas, full stops or "to" for ranges ("pp.84 to 92", "4 to 5").
 - First person, plain, direct. The author is a former business manager turned FE business teacher. Short declarative sentences, concrete examples from his classroom, no jargon without a plain gloss.
 - Numbers: words for small numbers and durations in prose ("eighteen hours", "ten minutes", "seventy per cent"), digits in tables, chapter numbers and citations. "per cent", not "%", in prose.
-- Lowercase for the model's name in prose: "the initiative initiative". Title case only in the book title.
+- Lowercase for Book 1's model name in prose: "the initiative initiative". Title case only in book titles. Named tools in this book (One In, Two Out; Policy Retirement Notice; Clash Log) keep the capitals in notes/canon.md.
 - Lowercase "part one", "chapter 7", "appendix B" in running text.
 - Headings: sentence case.
 - Citations: Harvard author-date in text, "(EEF, 2018)", "(Lombardo and Eichinger, 1996)". Every citation needs an entry in `manuscript/references.md`, kept alphabetical, in the same format as the existing entries. Do not invent sources. If you cannot verify a source, flag it rather than citing it.
 - Be honest about evidence. The book separates measured from projected results and says what the pilot does not show. Keep that. Do not overstate findings.
-- Each chapter closes on a short, pointed final paragraph that returns to the central line: stop doing the learning for students.
+- Each chapter closes on a short, pointed final paragraph that returns to the central line: stop doing the thinking for teachers.
 
 ## Markdown conventions
 

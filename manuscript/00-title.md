@@ -1,5 +1,6 @@
-# The Initiative Initiative
+# The Last New Initiative
 
-**Stop doing the learning for students**
+
+**Stop doing the thinking for teachers**
 
 Thomas Landy
