@@ -2,7 +2,9 @@
 
 > **Brief from the outline. Draft over it and delete it when the chapter is written.**
 >
-> - Open with the author's autumn marking dilemma from Book 1 chapter 5: reading an assignment written in language that does not sound like a typical sixteen- or seventeen-year-old, knowing that sophisticated prose is neither proof of AI misuse nor proof of learning.
+> - Open with the line printed at the top of the author's own BTEC Unit 1 lesson sheets and assignment guides: "you must write in your own words, do not copy and paste from the internet, do not use any version of AI, including Grammarly." Be honest that the author still runs a blanket ban he cannot enforce or check, and that this chapter is partly an argument with his own worksheets. (Author to confirm whether the wording is his or the department's.)
+>
+> - Connect it to the real autumn marking story in Book 1 chapter 6: writing-frame prompts left sitting above students' answers in final submissions. The lesson carries over. What a submission looks like tells you little about who did the thinking, whether the cause is a scaffold that never came down or a chatbot.
 >
 > - Explain clearly why AI text detectors fail: probabilistic scoring is unreliable, trivial edits or paraphrasing tools defeat them, and false positives create acute unfairness. Cite verified detector-evaluation and non-native-writer bias studies (e.g., Liang et al.; Weber-Wulff et al., verify exact citations before drafting), highlighting the disproportionate risk to EAL, neurodivergent and structured writers.
 >

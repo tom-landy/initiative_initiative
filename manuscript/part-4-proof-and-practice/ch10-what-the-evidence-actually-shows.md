@@ -12,6 +12,8 @@
 >
 > - Practical design for a lean one-term classroom AI pilot (cross-referencing appendix F): one course, one unit, baseline teacher time diary, cold unseen pre- and post-checks, Check-In Viva sampling, neutral student feedback and clear continue, adjust or stop thresholds.
 >
+> - What the author has already done and can report without inventing outcomes: the NotebookLM audio series and lesson quiz for T-Level project and change management (December 2024), and blanket no-AI instructions on BTEC Unit 1 materials (chapter 3). Neither was run as a trial, so neither has outcome data. Use them as the before picture the pilot is designed to test.
+>
 > - **Author input needed before drafting:** insert the author's own classroom AI trial results and a candid "what did not work" section once gathered, or frame clearly as an open pilot protocol awaiting Year 1 classroom data.
 >
 > - Close on the sticky-note line: stop letting AI do the thinking.

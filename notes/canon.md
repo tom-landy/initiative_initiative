@@ -7,7 +7,7 @@ Facts, figures and terms that appear in more than one place. If you change one, 
 - Working title: *The AI Initiative*, subtitle *Stop letting AI do the thinking* (confirm with author before drafting).
 - Book 1 is *The Initiative Initiative: Stop doing the learning for students* (last full text at commit 77954a0).
 - Book 2 is *The Last New Initiative: Stop doing the thinking for teachers* (`SLT_Book` branch). This book stands on its own and does not require the reader to have read Book 1 or Book 2.
-- Book 1 chapters cited here: chapter 2 (resource paradox), chapter 5 (AI rule and autumn marking dilemma), chapter 6 (teacher time table), chapter 7 (three-sided charter), chapter 10 (build term and video test), chapter 12 (beyond college and workplace learning), chapter 13 (model in other subjects), appendix B (the charter).
+- Book 1 chapters cited here: chapter 2 (resource paradox), chapter 5 (AI rule), chapter 6 (teacher time table, and the autumn marking story: writing-frame prompts left in BTEC Unit 1 submissions; it is not about suspected AI writing), chapter 7 (three-sided charter), chapter 10 (build term and video test), chapter 12 (beyond college and workplace learning), chapter 13 (model in other subjects), appendix B (the charter).
 
 ## Core terms
 
@@ -34,6 +34,14 @@ Facts, figures and terms that appear in more than one place. If you change one, 
 - More than twenty years in business: Imrion (2004, PCs and websites), software startup at twenty-three (2009, three employees), commercial management at Marks and Spencer, Lidl and Carphone Warehouse, director level in recruitment at Emerald Locums, Vargo and EOS.
 - Teaches BTEC National Business and T-Level in Management and Administration (business support).
 
+## Author's own AI work (verified from the author's Google Drive, 15 December 2026)
+
+- December 2024, T-Level core, project and change management: built a NotebookLM audio series from the textbook pages for the topic. Nine episodes on drivers for change (audio files dated 12 December 2024): drivers of change, why business changes, impacts of not responding to change, drivers for organisational change, role of HR, deep dives on customer needs, competitors and technology, overview of content. A second set of five steering prompts covers project management (overview, Six Sigma, PRINCE2, Agile, Scrum); no audio for that set was found.
+- Each episode had its own written steering prompt naming the specification content, plus "Please allow each host to finish their sentences rather than having the other host from jumping in as much."
+- Same unit: lesson quiz with 1-, 3-, 6- and 12-mark questions and model answers ("Band 4" exemplar). Whether this was AI-drafted is not confirmed. Do not say it was until the author confirms.
+- BTEC Unit 1 lesson sheets and assignment guides (2024/25 and 2025/26 versions) carry: "you must write in your own words – do not copy and paste from the internet, do not use any version of AI, including Grammerly" (original spelling and dash; quote in house style when used). Whether the wording is the author's or the department's is not confirmed.
+- No outcome data exists for any of this: no listening figures, no before and after scores. Do not imply any.
+
 ## Book 1 figures used here (must match Book 1 canon)
 
 - Pilot: first-year BTEC Business group of eighteen students, one unit, one term (January to Easter).
@@ -45,6 +53,7 @@ Facts, figures and terms that appear in more than one place. If you change one, 
 ## Open items (unverified or not yet done)
 
 - Confirm working title (*The AI Initiative*) and subtitle (*Stop letting AI do the thinking*) with the author.
+- Confirm with the author: (a) whether the T-Level lesson quiz model answers were AI-drafted, (b) whether the no-AI worksheet wording is his or the department's, (c) whether students used the NotebookLM episodes and any feedback he has, (d) whether he wants the book to mention that he drafts it with AI agents (ch06, introduction).
 - Author's classroom AI pilot / trial data (ch06 time log, ch10 trial results and what did not work, ch11 worked Hallucination Test transcript): not yet gathered. Do not invent numbers or results.
 - Employer interviews or quotes on the Junior Competence Paradox and T-Level placement AI expectations (ch12, ch13): not yet done.
 - Foreword: not yet commissioned.
