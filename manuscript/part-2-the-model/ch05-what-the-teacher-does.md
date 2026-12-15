@@ -1,34 +1,134 @@
 ## Chapter 5. Draft, verify, own: What the teacher does and stops doing
 
-> **Brief from the outline. Draft over it and delete it when the chapter is written.**
->
-> Evidence references: "CD" is `notes/author-ai-evidence-claude-and-drive.md` (section numbers, or eight-character chat references from its section 6). See also `notes/evidence-map.md`.
->
-> - **This is now the book's evidence chapter for practice, and it comes before the student chapter because most of the record is teacher work.** Lead with scale: CD sections 6 and 7.1 to 7.2. Whole T-Level core and BTEC unit resource suites built with an AI between May and July 2026, then used and repaired through the autumn term.
->
-> - **Draft.** What he actually handed over: decks, directed study sheets, booklets, recap quizzes (CD 3.12), mock papers and mark schemes, mark book formulas, calendars, emails. What he refused to hand over or took back: CD 7.5 and 7.6.
->
-> - **Verify, both ways.** The two lists that should anchor the chapter: errors the AI made that he caught (CD 7.3) and errors in his own materials the AI caught (CD 7.4). The point is not that the machine is reliable or unreliable. Checking only worked when he knew the content: the wrong wage band, the wrong unit, MoSCoW not being on his course.
->
-> - **Own.** Voice and judgement: his requests to strip "language that is clearly AI" and AI-sounding phrasing (CD 7.5); keeping his own email wording; "sample answers", not "model answers". Then the harder cases, told straight: model paragraphs in a student's voice (CD 3.11, `32ba9fa2`), invented case studies for an employer (CD `7930522b`), the overnight build he would "check in the morning" (CD 7.1).
->
-> - State the **Teacher Verification Rule**: never put unverified AI output in front of a class, and never enter student personal data into consumer AI tools. Then face CD 7.9: the record shows the second half broken in a number of chats. How that is told is the author's decision (README open items); the rule cannot be stated as if it had always been kept.
->
-> - High-value uses, kept from the previous brief only where the record supports them: unseen retrieval quizzes from existing content (CD 3.12), vocational case variations (CD `c562c8cd`, `136acd41`), reading-level adaptations (CD `980fee57`), spec gap checks (CD `f4b7a839`, `36fa4ccd`). Flawed worked examples for students to diagnose: no case in the record yet; mark as untested.
->
-> - **Workload.** The record has no timings at all (CD 7.10). Do not estimate hours saved. Show the signals that exist (the quick, medium and heavy rule over resource use, `a001e6d0`; "waiting for my input between lessons is a waste of time", `90c0a0ad`; the overnight build) and set up the time log in appendix F. Any workload table must separate measured hours (none yet) from projections.
->
-> - Earlier ChatGPT and Drive items (`notes/author-ai-evidence-log.md` G4, C4 to C6) as further examples, with their open checks: whether the E3, E6 and E7 sheet was edited and taught, and whether the Sandpiper Bay material (now linked to a T-Level deck, CD section 8) was checked.
->
-> - Close on the sticky-note line: stop letting AI do the thinking.
->
-> **Section plan (about 3,000 words)**
->
-> 1. **One summer, one course** (400). May to July 2026: T-Level core and BTEC units built with an AI; the overnight prompt; 89 recap quizzes by script. Evidence: CD 7.1, 3.12.
-> 2. **Draft: what I handed over** (400). Decks, directed study, booklets, mock papers and mark schemes, mark book formulas, calendars, emails (CD 6 counts). What he took back or never handed over (CD 7.6).
-> 3. **Verify: what it got wrong that I caught** (450). Invented career details, wrong wage band, wrong sector, wrong unit, wrong claims in a course review (CD 7.3). Each was caught because he knew the content.
-> 4. **Verify: what I got wrong that it caught** (400). Mark book formulas, errors in his own papers, out-of-date figures in directed study, a placement booklet with no hours log (CD 7.4). Checking runs both ways.
-> 5. **Own: voice** (350). "Remove language that is clearly AI"; AI-sounding phrasing stripped from a leadership proposal; his own email wording kept (CD 7.5).
-> 6. **Own: the hard cases** (450). Model paragraphs in a student's voice (CD 3.11, `32ba9fa2`); case studies invented for an employer (`7930522b`); the build he would check in the morning. Name what each risks.
-> 7. **The Teacher Verification Rule, and where I broke it** (300). State the rule. Then CD 7.9. **Pending author decision: do not draft this section until it is made.**
-> 8. **Workload without numbers** (250). No timings exist (CD 7.10). The signals that do (the usage rule `a001e6d0`, `90c0a0ad`). Start a time log (appendix F). Close.
+### One summer, one course
+
+Most books about AI in education start with students. This one starts with teachers, because on my own record the heaviest AI user in my classroom was not a seventeen-year-old cutting corners on homework. It was me.
+
+Between June 2025 and mid-December 2026, I logged 190 school chats in a single AI tool: two isolated chats in mid-2025, followed by 188 between March and mid-December 2026, peaking at 38 in November. Alongside those sit parallel files in Google Drive and ChatGPT from the same stretch. That body of work is the real-world test of `draft, verify, own`.
+
+The biggest push came over one summer. Between May and July 2026, I used an AI tool to help build full resource suites across all seven core elements of the T-Level in Management and Administration: schemes of work, lesson slide decks, directed study sheets, handouts, and 89 ten-question recap quizzes generated by a script. Over the same months, I rebuilt and audited materials for BTEC Business Units 1, 2, 3 and 8.
+
+At the peak of that build, in late June and again on the first of July, I typed a prompt that captures both the pull and the trap of teacher-side AI: "Do not wait for my approval, please just create the work & I will check it all in the morning."
+
+I meant it at the time. September was coming fast, I had a full T-Level core to get ready alongside live teaching, and a tool could generate twelve lesson decks, twelve directed study sheets and twelve handouts overnight. Then September arrived. I walked into class with those suites and spent much of the autumn term teaching from them, fixing mistakes mid-flight, and hunting for files built over the summer that I could no longer locate.
+
+Drafting with a machine is fast. Verifying what it produced is skilled, slower work. Owning what lands in front of students is harder still.
+
+### Draft: what I handed over
+
+Across those 190 chats, the split of work is clear. Just over half, 103 chats, produced student-facing materials and messages: lesson decks, directed study sheets, workbooks, recap quizzes, mock papers, mark schemes and student emails. Another 49 were my own planning and admin: mark book formulas, grade lookups, calendar files, timetables and course review checks. Thirteen were parent emails, ten were employer outreach and briefs, nine were colleague or management documents, two were batches of UCAS references, and four had an unclear audience.
+
+Parallel files outside that chat history show the same drafting habit, alongside gaps in my own tracking. In Google Drive sits an AI-generated scheme of work spreadsheet for T-Level Core Elements E3, E6 and E7, still saved under its literal prompt fragment (`can you give me a SOW for the missing elements in...`), full of timed exam tasks, colour-coded self-assessment and RAG trackers, with no edit log showing whether it was ever revised and taught live. In my ChatGPT Library from early December 2026 sit a Sports Direct organisation chart image and a Sandpiper Bay hotel illustration and text file. Three days later, a separate chat built a T-Level change-management deck around the Sandpiper Bay scenario, yet I have no record proving the earlier image or text were checked line by line.
+
+Four drafting workflows stood up consistently under the Thinking Test, and each is captured as a workflow card in appendix C:
+
+- **Unseen recap quizzes from existing content.** The 89 T-Level directed study quizzes worked because the tool was locked strictly to each sheet's own text, every batch was rendered to PDF to check layout, and revision sheets that did not suit a quiz were dropped.
+- **Vocational case variations.** Rebuilding scenarios around new contexts, such as a NorthBay and FastRoute change-management sequence, removed repetitive drafting. Asking for a 7S analysis of that case even surfaced a design flaw: all seven elements clashed, weakening evaluation, so I added a partial match.
+- **Reading-level adaptations.** Simplifying a BTEC Unit 1 writing frame for a student with learning differences worked once I gave an explicit red line: simplify the reading level without answering for the learner.
+- **Specification gap audits.** Checking existing BTEC Unit 1 and Unit 8 templates and decks against Pearson's specification reliably exposed missing criteria, stale dates and format mismatches.
+
+One strong idea often praised in CPD sessions is not on that list yet: generating deliberately flawed worked examples for students to diagnose. It sits in appendix C marked untested, because I have no documented classroom case of it yet.
+
+What I took back mattered just as much. I stopped letting the tool edit my master decks, required agreed structure before building, ditched over-designed workbooks for plain templates, and often edited booklets myself while taking only raw text.
+
+### Verify: what it got wrong that I caught
+
+If you want plain proof that unverified AI output never belongs in front of a class, look at what the tool got wrong across my own chats.
+
+In July 2026, I asked it to draft a short self-introduction deck for new classes based on my background in business and technology. Its first version arrived fluent, confident and padded with invented career details I had never given it. I called it out and had it rebuilt strictly from facts I supplied, with placeholders anywhere I had left a blank.
+
+Earlier that month, while building BTEC induction materials from a course overview image, the tool relabelled my Unit 8 (Recruitment and Selection) as Unit 22 (Market Research). When I told it plainly that my units were 1, 2, 3 and 8, it argued across two turns before conceding and correcting the copy.
+
+Other errors sat quietly inside routine teaching and management documents:
+
+- In an employer guide to degree apprenticeships built for a student to use, it gave the wrong UK minimum wage band, corrected only because I queried it.
+- In an end-of-year BTEC Certificate course review, it produced wrong cohort sizes, wrong year labels and a flat claim that no learner achieved above Merit the previous year when three got Distinction.
+- Asked for local and national competitor examples across fifteen named companies in BTEC Unit 1, it researched the wrong industry sector until I pulled it back.
+- In a three-hour T-Level Element 6 revision deck, it inserted a question referring back to an earlier question students had never seen.
+- In a BTEC Unit 3 holiday budgeting model answer, it missed a train cost and then overcorrected when challenged; in an insurance pricing simulation, it got the auction mechanics wrong until I corrected the rule.
+- On practical checks, it claimed Microsoft Forms could not import documents when it could, insisted a major fashion retailer had no mission statement when one existed, quietly deleted an opening quiz from a Unit 3 deck while revising it, and resent an outdated recruitment poster after we had already fixed it.
+
+Not one of those mistakes looked hesitant on screen. Every one arrived cleanly formatted and ready to hand out.
+
+And I caught every single one for one reason: I knew the content. I knew my own career, my cohort's Distinctions, my BTEC units and UK pay rates. Verification is not proofreading. Hand over a subject you barely know, and those errors walk straight into your lesson.
+
+### Verify: what I got wrong that it caught
+
+Honesty cuts both ways. Across the same 190 chats, the tool caught a steady run of real errors in my own work.
+
+Several were spreadsheet bugs quietly distorting student tracking. Reviewing my BTEC mark book in October 2026, it found Unit 3 grade formulas shifted by one column, averages summing instead of averaging, wrong Unit 8 points, and unsat papers displaying as U grades. On another tracking sheet, it caught wrong Unit 8 cell references in two columns.
+
+Several were assessment errors caught just before students sat down. Building a mark scheme for my Year 1 T-Level Core Practice Paper 1 in November, it found three errors to fix before Monday: a flawed business-size answer, an unclear royalty basis and an unspecified number of points, alongside content from outside the stated elements. Earlier that month, checking assessment papers for a student email, it spotted that my Element 1 paper contained Element 2 content.
+
+Others were factual mistakes sitting inside my existing packs. Auditing ten T-Level Element 1 directed study sheets against their lesson decks, it caught an incorrect partnership size, a tax placed under the wrong Act, and stale GDP and tax figures, then traced the same tax error into a slide deck. Elsewhere it flagged out-of-date minimum wage figures in a directed study sheet, inconsistent return-on-investment formulas across schemes of work, missing functional areas in a Unit 1 deck, and outdated right-to-work penalties and pay law in a Unit 8 template.
+
+One catch was purely structural and hard to laugh off: reviewing an old T-Level placement booklet, it found forty-five copy-pasted diary tables, no hours log and no sign-off page.
+
+In September, it also challenged my BTEC Unit 2 score band counts, tallying 67 students and one Fail against my stated 73 and seven. That discrepancy went unresolved in the chat, which proves the right habit: when memory and a script clash, go back to the primary register.
+
+Because the checker makes errors on its own checks too. It generated college INSET calendar files with every session an hour late due to a missing timezone, and later had to correct its own earlier UCAS points error.
+
+Two-way verification is the real case for keeping a human in charge. A tired teacher misses shifted columns and stale statutory rates. A probabilistic model misses context and invents details. Neither should walk into a classroom unchecked, and together they catch far more than either does alone.
+
+### Own: voice
+
+Ownership shows up first at the sentence level.
+
+Large language models carry an unmistakable house style: neat rhetorical contrasts, upbeat transitions, em dashes, little arrows, clipped fragments and a corporate warmth no British sixth-form teacher speaks aloud on a wet Tuesday morning.
+
+Students, parents and managers spot that gloss quickly. Across the year, I had to strip it out deliberately. Preparing a Sandpiper Bay hotel deck with speaker notes I was going to present myself, I asked explicitly for a pass "to remove language that is clearly AI". Building a sixty-slide BTEC Unit 3 exam deck, I asked it to rewrite text that read as AI-generated, cutting out em dashes, arrows and staccato fragments. Drafting a senior leadership presentation on moving from BTEC to T-Level, I rejected shiny lines like "designed to open doors, not narrow them" and demanded plain, humanised copy. Adding named teaching strategies across a hundred T-Level lessons and thirty-six weeks of BTEC Level 2 schemes of work, I asked for "human readable" wording instead of management fluff.
+
+The same held in correspondence. I used AI regularly to take the heat out of a late-evening draft or check whether I was breaching BTEC post-submission feedback rules. Yet on several sensitive messages, including replies to parent complaints and mandatory Unit 8 interview notices, I rejected the tool's smoother rewrites and kept my own blunter phrasing. On one complaint reply, I cut out extra catch-up promises the tool offered and kept a brief, honest apology. And on Unit 2 exam slides, as noted in chapter 4, I insisted on "sample answers" rather than "model answers" so my wording matched my classroom message.
+
+Voice is not vanity. Teaching runs on personal credibility. Use a tool to test structure or cool down a sharp paragraph, then strip out the synthetic gloss and own every word before it leaves your inbox.
+
+### Own: the hard cases
+
+The clean wins of teacher AI use are easy to defend. Three uncomfortable cases from my own record show where `draft, verify, own` gets genuinely hard.
+
+First: model paragraphs in a student's voice. During BTEC Unit 1 marking in June 2026, I used an AI tool to check submissions against criteria and build viva sheets. On a first-year learner's draft, I asked it to recommend a Merit paragraph in the student's voice. It produced a Costa Express paragraph calibrated to read cleanly without looking ghostwritten, leaving a bracketed gap for a figure and warning me not to let the student invent numbers; I followed up asking where to place it and for a matching reference. In another session that week, after final grades had been submitted, I asked for model paragraphs in a student's informal style for teaching purposes. The record does not show whether the first paragraph was ever used as a teaching sample or went near a submission, and that is not the excuse. The risk is plain. Drafting prose tailored to sound like a specific student pushes straight into the over-scaffolding and authorship boundary that Joint Council for Qualifications rules exist to guard (JCQ, 2025a). Even when you are trying to show a struggling learner what Merit looks like, writing in their voice removes the exact thinking they have to do to reach it.
+
+Second: invented case studies for an employer. In December 2026, needing placement examples for a local employer when I had no real stories ready to share, I asked the tool to invent eleven placement case studies based on what first-year T-Level students can do, anonymised and set in local towns. They were labelled illustrative. That label is vital, because presenting fiction as fact to an employer is simple dishonesty. Even labelled, though, invented examples carry a real risk: they polish a course beyond what your real evidence bank can show, and they tempt you to swap plausible AI fiction for the slower work of collecting real student stories with consent.
+
+Third: the overnight build. "Do not wait for my approval, please just create the work & I will check it all in the morning." Anyone teaching a full timetable knows what happens at eight o'clock when thirty-six new files sit waiting before period one. You do not read thirty-six files line by line. You skim. You catch the broken heading and miss the subtle specification drift, the unseen question reference, or the task pitched twenty minutes too long. Batch generation turns a teacher from an author into an overwhelmed proofreader, and overwhelmed proofreaders miss things.
+
+All three choices look tempting late at night. Every one of them bends or breaks the Thinking Test by morning.
+
+### The Teacher Verification Rule, and where I broke it
+
+That leads directly to one hard standard for staff, the **Teacher Verification Rule**:
+
+1. Never put unverified AI output in front of a class.
+2. Never paste student personal data into consumer AI tools.
+
+Writing that rule down is simple. Pretending I always kept it would be dishonest.
+
+The overnight build tested the first half. Routine term-time pressure broke the second. When you are working late on a personal consumer account because the college has not provided an approved workspace, it takes five seconds to paste a parent email draft, a batch of UCAS reference notes, a results spreadsheet, a placement CV or an assessment query straight into a browser window without stopping to strip out student names, grades, attendance figures or support details. I crossed that line myself, more than once, and any teacher who tells you it takes malice rather than fatigue has never worked a sixty-hour week in November.
+
+Under UK GDPR and Department for Education data protection guidance on generative AI in schools and colleges, personal and special-category student data does not belong in unapproved consumer tools sitting outside institutional agreements and governance controls (DfE, 2026b; ICO, 2023). Crossing that line is a serious failure of two things at once: personal professional habit, letting convenience outrun data discipline, and institutional provision, leaving staff on personal consumer accounts with no college-approved, UK-GDPR-compliant alternative, a gap I return to in chapter 9.
+
+The replacement habit has to be mechanical and non-negotiable. Either anonymise completely before anything touches a prompt: replace every name with "Student A", strip candidate numbers, contact details and identifying context, and never upload raw results tables or scanned scripts. Or close the tab and wait for a college-approved, UK-GDPR-compliant tool. No shortcut justifies putting a student's personal data where it should not be.
+
+### Workload without numbers
+
+Most AI pitches for teachers open with a big number: five hours saved a week, or ten.
+
+My honest number from 190 school chats is simpler: zero proven hours saved.
+
+I kept no timings across any of those chats. Not one records how long a task took with AI versus without it, or counts the verification bill afterwards: reading overnight decks, arguing over unit numbers, stripping out AI prose, fixing broken timezones or hunting in November for a practice paper built six weeks earlier. Because I kept no timings, this book makes zero claims about hours saved by my own use.
+
+Where we do have careful measurements, they come from the Education Endowment Foundation. In the EEF's randomised Teacher Choices trial with Key Stage 3 science teachers using ChatGPT, teachers saved an average of 25.3 minutes per week on lesson and resource preparation, a 31 per cent reduction, after a five-week learning period, with no drop in assessed resource quality and savings mostly on one or two activities rather than whole-lesson builds (EEF, 2024). In the EEF's primary trial of Oak's Aila lesson-planning assistant, teachers reported roughly a quarter reduction in planning time alongside mixed views on workload and usefulness (EEF, 2026).
+
+Those trials are honest, useful evidence for bounded prep tasks in Key Stage 3 science and primary classrooms. They do not prove equivalent savings in further education on full vocational course builds, where specification accuracy and assessment integrity carry a much heavier checking cost.
+
+My own record shows pressure signals, not proven savings: setting a quick, medium and heavy rule over usage limits; noting during a fourteen-deck Element 4 finance build that waiting for my input between lessons was a waste of time; and reaching for an overnight prompt. Speed felt urgent. Net hours saved remain unmeasured.
+
+| Source | What it measured | What it shows | What it does not prove |
+|---|---|---|---|
+| My 190 school chats | Volume, outputs, two-way error catches | High drafting volume and mutual error checking | Net hours saved (no timings kept) |
+| KS3 science trial (EEF, 2024) | Weekly lesson and resource prep time | 25.3 minutes saved per week (31 per cent) after five weeks, mostly on one or two activities | Equivalent savings on full FE vocational builds |
+| Primary Aila trial (EEF, 2026) | Primary planning time and staff views | Roughly a quarter reduction in planning time, with mixed views | Guaranteed workload drop across phases |
+
+Do not judge workload by how fast a draft appears at midnight. Start the weekly time log in appendix F before you build, count verification time as real time, and let honest numbers decide what stays.
+
+Draft where the friction is mechanical, verify every fact yourself, own every teaching judgement, and stop letting AI do the thinking.
