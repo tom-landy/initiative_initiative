@@ -1,24 +1,25 @@
 # Author AI Evidence Log
 
-*Compiled 15 December 2026. Privacy note: because this repository is public, the author's personal email address, raw Gmail thread IDs and private invoice amounts have been redacted while preserving every substantive date, tool, course reference, quote and confidence rating.*
+*Compiled and updated 15 December 2026. Privacy note: because this repository is public, the author's personal email address, raw Gmail thread IDs, private invoice amounts, internal ChatGPT file IDs and an employer acronym in a personal teaching CV filename have been redacted while preserving every substantive date, tool, course reference, quote and confidence rating.*
 
 ## 1. Sources searched and sources not reached
 
 ### Sources searched (read-only)
 
-- Personal Gmail (`[personal Gmail redacted]`) via Google Workspace search.
-- Google Drive (connected to `[personal Gmail redacted]`) via Google Workspace search.
-- GitHub repository (`tom-landy/initiative_initiative`) git history across branches (`claude/funny-bohr-fmhsjx`, `SLT_Book`, `AI_Book`), added in section 6 below.
+- **Personal Gmail** (`[personal Gmail redacted]`) via Google Workspace search (15 December 2026).
+- **Google Drive** (connected to `[personal Gmail redacted]`) via Google Workspace search (15 December 2026).
+- **ChatGPT Library** metadata and ranked document excerpts (15 December 2026). Note: a separate conversation retrieval returned summaries rather than complete original transcripts and was excluded as primary evidence. Library creation dates are not necessarily original creation or classroom delivery dates; model-generated flags confirm AI-generated artefacts, not the exact model, original prompt or subsequent use.
+- **GitHub repository** (`tom-landy/initiative_initiative`) git history across branches (`claude/funny-bohr-fmhsjx`, `SLT_Book`, `AI_Book`), documented in section 7 below.
 
 ### Sources not reached
 
 - College email account (sent items and inbox).
-- College OneDrive and SharePoint.
+- College Google Drive, OneDrive and SharePoint.
 - Google Classroom, Microsoft Teams class posts, Moodle, or other VLEs.
-- AI tool histories and workspaces: ChatGPT chat history, Gemini chat history and Gems, NotebookLM notebooks, Claude projects and artifacts, Microsoft Copilot, Grammarly, Canva Magic, Quizizz/Kahoot AI, Oak's Aila, TeacherMatic, and MagicSchool.
+- AI tool histories and workspaces: full ChatGPT conversation transcripts, Gemini chat history and Gems, NotebookLM notebooks, Claude projects and artifacts, Microsoft Copilot, Grammarly, Canva Magic, Quizizz/Kahoot AI, Oak's Aila, TeacherMatic, and MagicSchool.
 - Local machine: Documents, Downloads, Desktop, and browser bookmarks or history.
 
-## 2. Timeline table
+## 2. Combined timeline table
 
 | Date | Item | Course | Tool | Confidence | Location |
 |---|---|---|---|---|---|
@@ -28,17 +29,24 @@
 | 5 July 2024 (date in document text) | Tech Teacher Encounters Workshop notes (includes AI in the workplace and curriculum innovation actions) | Cross-curricular / FE teaching CPD | None (shared workshop notes in Drive) | CONFIRMED | Google Drive: `Notes from Tech Teacher Workshops.docx` |
 | Unknown (2025/26 inferred from filename) | BTEC Unit 1 Learning Aim E lesson plans (`2526`, `2526_a`, `2526_b`) | BTEC Business Unit 1, Learning Aim E | Unconfirmed (possible AI-assisted drafting or iteration) | INFERRED | Google Drive: `Lesson Plan 2526`; `Lesson Plan 2526_a`; `Lesson Plan 2526_b` |
 | Unknown (no date in search metadata) | AI-generated Scheme of Work spreadsheet for missing T-Level Core elements | T-Level Management and Administration (Level 3), Core Elements E3, E6, E7 | Unconfirmed LLM (likely Gemini or ChatGPT, exported to Google Sheets) | CONFIRMED (AI-generated output) / INFERRED (specific tool) | Google Drive: `can you give me a SOW for the missing elements in...` |
+| 12 November 2026 (UTC, Library metadata) | Print preparation of Book 1 (three print PDFs) | Not applicable (book production) | ChatGPT | CONFIRMED generated files (contents UNREAD) | ChatGPT Library: `/The_Initiative_Initiative_Manuscript_Bleed.pdf` and two print cover PDFs |
 | 16 November 2026 (email timestamp) | Speechify Premium annual subscription receipt | Personal / general work | Speechify | CONFIRMED | Personal Gmail (receipt on file) |
 | 16 November 2026 (email timestamp) | ElevenLabs Starter subscription receipt | Personal / general work | ElevenLabs | CONFIRMED | Personal Gmail (receipt on file) |
+| 22 November 2026 (UTC, Library metadata) | Teaching CV document | Not applicable (personal) | ChatGPT | CONFIRMED generated file (contents UNREAD) | ChatGPT Library: `[teaching CV filename redacted]` |
 | 30 November 2026 (git commit timestamp) | Book 1 manuscript imported from Word and split one file per chapter by AI coding agent | Book 1 (*The Initiative Initiative*) | Claude / Claude Opus 5.5 | CONFIRMED (repo structuring) | GitHub repo: commit `77954a0` |
+| 30 November 2026 (UTC, Library metadata) | Book 1 cover development (three cover files) | Not applicable (book production) | ChatGPT | CONFIRMED generated files (contents UNREAD) | ChatGPT Library: `/The_Initiative_Initiative_216_Page_Cover.pdf` and two cover PNGs |
 | 1 December 2026 (email timestamp) | Anthropic one-time API/platform credit purchase receipt | Personal / general work | Claude / Anthropic API | CONFIRMED | Personal Gmail (receipt on file) |
-| 11 December 2026 (git commit timestamps) | Book 2 (`SLT_Book`) skeleton and README workflow built from outline docx by AI coding agent | Book 2 (*The Last New Initiative*) | Claude / Claude Opus 5.5 | CONFIRMED (repo scaffolding) | GitHub repo: commits `359380e`, `1d0ab0e` |
+| 2 December 2026 (UTC, Library metadata) | Sports Direct organisation chart image | Not established (teaching inferred from subject matter only) | ChatGPT | CONFIRMED generated file (contents UNREAD) | ChatGPT Library: `/Sports Direct Organizational Chart.png` |
+| 4 December 2026 (UTC, Library metadata) | Sandpiper Bay revised text | Not established | ChatGPT | CONFIRMED generated file (contents UNREAD) | ChatGPT Library: `/Sandpiper Bay - Revised Text.txt` |
+| 4 December 2026 (UTC, Library metadata) | Sandpiper Bay hotel illustration | Not established | ChatGPT | CONFIRMED generated file (contents UNREAD) | ChatGPT Library: `/Sandpiper Bay Hotel by the Sea.png` |
+| 11 December 2026 (11:24 UTC, Library metadata) | Editorial feedback on *The Last New Initiative* | Not applicable (FE leadership writing) | ChatGPT | CONFIRMED generated file and visible excerpts | ChatGPT Library: `/The Last New Initiative - Editorial Feedback.docx` |
+| 11 December 2026 (12:08 to 12:11 UTC, git timestamps) | Book 2 (`SLT_Book`) skeleton and README workflow built from outline docx by AI coding agent | Book 2 (*The Last New Initiative*) | Claude / Claude Opus 5.5 | CONFIRMED (repo scaffolding) | GitHub repo: commits `359380e`, `1d0ab0e` |
 | 12 December 2026 (email timestamp) | ChatGPT Plus feature announcement email confirming active Plus plan | Personal / general work | ChatGPT (Plus plan) | CONFIRMED | Personal Gmail (email on file) |
 | 15 December 2026 (git commit timestamp) | Book 3 (`AI_Book`) chapter plan and brief skeleton created from Book 1 by AI agent | Book 3 (*The AI Initiative*, working title) | Antigravity | CONFIRMED (chapter planning and scaffolding) | GitHub repo: commit `c0f40bc` |
 
-## 3. Evidence items (Google Workspace)
+## 3. Evidence items: Google Workspace
 
-### Item 1: T-Level ESP Provider and Candidate Guidance (Autumn 2023 and Summer 2024)
+### Item G1: T-Level ESP Provider and Candidate Guidance (Autumn 2023 and Summer 2024)
 
 - **What it is:** City & Guilds T-Level Employer-Set Project and Business Support guidance PDFs containing official rules on permitted AI use, AI misuse, and JCQ malpractice sanctions.
 - **Date:** Autumn 2023 and Summer 2024 (from document titles and version footers; file creation metadata not exposed in search results).
@@ -51,7 +59,7 @@
 - **Location:** Google Drive (`Autumn 2023 ESP Provider Guidance.pdf`, `Autumn 2023 ESP Candidate Guidance.pdf`, `Summer 2024 ESP Provider Guidance.pdf`, `Summer 2024 ESP Candidate Guidance.pdf`, `Provider Guidance.pdf`).
 - **Confidence:** CONFIRMED (seen in Google Drive search results).
 
-### Item 2: BTEC Unit 1 Assessment Record Templates (AI Declarations)
+### Item G2: BTEC Unit 1 Assessment Record Templates (AI Declarations)
 
 - **What it is:** Blank Pearson BTEC assessment record templates for Unit 1 Assignment 2 containing standard learner and assessor AI declarations signed by Tom Landy.
 - **Date:** 17 May 2024 (date entered inside the document text: `17.05.24`; file metadata not exposed).
@@ -64,7 +72,7 @@
 - **Location:** Google Drive (`btec-assessment-record-U1A2 BLANK` and `btec-assessment-record-U1A2 BLANK aaaaaaaaaaaaaaaaaaaa`).
 - **Confidence:** CONFIRMED (seen in Google Drive search results).
 
-### Item 3: Tech Teacher Encounters Workshop Notes
+### Item G3: Tech Teacher Encounters Workshop Notes
 
 - **What it is:** Shared CPD workshop notes from Bexhill 6th Form covering industry sessions (including "AI in the workplace") and curriculum innovation actions involving Copilot and ChatGPT.
 - **Date:** 5 July 2024 (from document text: "5th July 2024, Bexhill 6th Form"; file metadata not exposed).
@@ -77,7 +85,7 @@
 - **Location:** Google Drive (`Notes from Tech Teacher Workshops.docx`).
 - **Confidence:** CONFIRMED (seen in Google Drive search results).
 
-### Item 4: AI-Generated T-Level Scheme of Work Spreadsheet
+### Item G4: AI-Generated T-Level Scheme of Work Spreadsheet
 
 - **What it is:** A Google Sheet containing a Scheme of Work for T-Level Management and Administration Core Elements E3, E6, and E7, titled with a literal AI prompt fragment.
 - **Date:** Unknown (no date visible in document text or search metadata).
@@ -92,7 +100,7 @@
 - **Location:** Google Drive (`can you give me a SOW for the missing elements in...`, Google Sheet).
 - **Confidence:** CONFIRMED that the file exists and is AI-generated output (seen in Google Drive); INFERRED as to the exact LLM used.
 
-### Item 5: BTEC Unit 1 Learning Aim E Lesson Plans (`2526`, `2526_a`, `2526_b`)
+### Item G5: BTEC Unit 1 Learning Aim E Lesson Plans (`2526`, `2526_a`, `2526_b`)
 
 - **What it is:** Three iterative versions of a four-lesson sequence for BTEC Unit 1 Learning Aim E (Innovation and Enterprise).
 - **Date:** Unknown (academic year 2025/26 inferred from `2526` in filenames; file metadata not exposed).
@@ -105,70 +113,113 @@
 - **Location:** Google Drive (`Lesson Plan 2526`, `Lesson Plan 2526_a`, `Lesson Plan 2526_b`).
 - **Confidence:** INFERRED (the structured activity descriptions and iterative expansion across versions resemble AI-assisted lesson planning, but no prompt or tool name is recorded in the files).
 
-### Item 6: Speechify Premium Subscription Receipt
+### Items G6 to G9: Personal Paid AI Subscriptions and Credits (November to December 2026)
 
-- **What it is:** Annual subscription receipt for Speechify Premium (AI text-to-speech tool).
-- **Date:** 16 November 2026 (subscription period 13 November 2026 to 13 November 2027).
-- **Course, unit and level:** Not specified (personal account).
-- **Tool used:** Speechify Premium.
-- **Who it was for:** Author only (personal subscription).
-- **Sign of student use or outcome:** None visible.
-- **Location:** Personal Gmail (receipt on file).
-- **Confidence:** CONFIRMED (seen in Gmail).
+- **G6 (16 November 2026):** Speechify Premium annual subscription receipt (AI text-to-speech tool; period 13 November 2026 to 13 November 2027). CONFIRMED (personal Gmail).
+- **G7 (16 November 2026):** ElevenLabs Starter subscription receipt (AI voice/audio generation tool; period 16 November 2026 to 16 December 2026). CONFIRMED (personal Gmail).
+- **G8 (1 December 2026):** Anthropic Ireland, Limited one-time API/platform credit purchase receipt (personal individual organisation). CONFIRMED (personal Gmail).
+- **G9 (12 December 2026):** OpenAI product email confirming active ChatGPT Plus plan. CONFIRMED (personal Gmail).
+- **Note:** All four confirm personal practitioner access to paid AI tools; none show student use or course attribution in Gmail.
 
-### Item 7: ElevenLabs Starter Subscription Receipt
+## 4. Evidence items: ChatGPT Library
 
-- **What it is:** Subscription receipt for ElevenLabs Starter (AI voice/audio generation tool).
-- **Date:** 16 November 2026 (billing period 16 November 2026 to 16 December 2026).
-- **Course, unit and level:** Not specified (personal account).
-- **Tool used:** ElevenLabs.
-- **Who it was for:** Author only (personal subscription).
-- **Sign of student use or outcome:** None visible.
-- **Location:** Personal Gmail (receipt on file).
-- **Confidence:** CONFIRMED (seen in Gmail).
+### Item C1: Print preparation of Book 1
 
-### Item 8: Anthropic One-Time Credit Purchase Receipt
+- **Date:** 12 November 2026 (13:53:57, 13:59:11 and 14:02:16 UTC, Library creation metadata).
+- **Course:** Not applicable (book production). **Tool:** ChatGPT Library, model-generated flag (specific model unknown).
+- **Audience:** Author (inferred from book production filenames).
+- **Input and prompt:** Not verified.
+- **Output:** Three generated PDF records: `The_Initiative_Initiative_Print_Cover_300PPI.pdf`, `The_Initiative_Initiative_Print_Cover_Embedded_Fonts.pdf`, and `The_Initiative_Initiative_Manuscript_Bleed.pdf`.
+- **Checking or changes:** Successive filenames indicate different print-preparation targets; successful technical correction is not established.
+- **Student use, outcome and workload:** Not established.
+- **Location:** ChatGPT Library root (internal file IDs redacted).
+- **Confidence:** CONFIRMED metadata and generation flag; contents UNREAD.
 
-- **What it is:** Receipt for a one-time API/platform credit purchase from Anthropic Ireland, Limited (personal individual organisation).
-- **Date:** 1 December 2026.
-- **Course, unit and level:** Not specified (personal account).
-- **Tool used:** Anthropic / Claude API.
-- **Who it was for:** Author only (personal developer/API usage).
-- **Sign of student use or outcome:** None visible.
-- **Location:** Personal Gmail (receipt on file).
-- **Confidence:** CONFIRMED (seen in Gmail).
+### Item C2: Teaching CV
 
-### Item 9: ChatGPT Plus Plan Confirmation Email
+- **Date:** 22 November 2026 (21:39:39 UTC, Library creation metadata).
+- **Course:** Not applicable (personal). **Tool:** ChatGPT Library, model-generated flag.
+- **Audience:** Author (inferred from filename).
+- **Input and prompt:** Not verified. **Output:** Teaching CV Word document (specific employer acronym redacted for public repo privacy).
+- **Checking, outcome and workload:** Not established.
+- **Location:** ChatGPT Library root (filename and internal file ID redacted).
+- **Confidence:** CONFIRMED metadata; contents UNREAD.
 
-- **What it is:** OpenAI product email ("New in Plus: a proactive, personal assistant") confirming an active Plus plan ("Dots are now included in your Plus plan").
-- **Date:** 12 December 2026.
-- **Course, unit and level:** Not specified (personal account).
-- **Tool used:** ChatGPT (Plus plan).
-- **Who it was for:** Author only (personal subscription).
-- **Sign of student use or outcome:** None visible.
-- **Location:** Personal Gmail (email on file).
-- **Confidence:** CONFIRMED (seen in Gmail).
+### Item C3: Book 1 cover development
 
-## 4. Answers to the four specific questions
+- **Date:** 30 November 2026 (20:03:11, 20:05:04 and 20:07:06 UTC, Library creation metadata).
+- **Course:** Not applicable (book production). **Tool:** ChatGPT Library, model-generated flags.
+- **Audience:** Author and prospective readers (inferred).
+- **Input and prompt:** Not verified. **Output:** `Initiative: A Practical Learning Model.png`, `The Initiative Initiative Book Cover Spread.png`, and `The_Initiative_Initiative_216_Page_Cover.pdf`.
+- **Checking:** Multiple outputs exist; author acceptance and specific corrections not verified.
+- **Student use, publication outcome and workload:** Not established.
+- **Location:** ChatGPT Library root (internal file IDs redacted).
+- **Confidence:** CONFIRMED metadata; contents UNREAD.
 
-- **a. Were the T-Level lesson quiz model answers AI-drafted?** No evidence found in Google Workspace. Searches across Google Drive and personal Gmail did not locate the T-Level lesson quiz with 1/3/6/12-mark model answers. Only standard City & Guilds slides (`1 Drivers of Change`, `L8_T6_McKinsey`, `L9_T6_5.12.23`, `L10_T6_`), a combined slide deck (`Project and Change Management ALL`), a learner worksheet (`1 Drivers of Change_learner`), and the AI-generated Scheme of Work spreadsheet (`can you give me a SOW for the missing elements in...`) were found.
-- **b. Is the "no AI" worksheet wording his or the department's?** No evidence found in Google Workspace. The BTEC Unit 1 sheets containing the wording "do not use any version of AI, including Grammerly" were not found in personal Google Drive or personal Gmail. The only BTEC Unit 1 AI-related wording found in Google Drive was the standard Pearson learner and assessor declaration in `btec-assessment-record-U1A2 BLANK`.
-- **c. Did students use the NotebookLM episodes? Any feedback?** No evidence found in Google Workspace. Searches for NotebookLM, podcast, and audio overview returned no files or emails in personal Google Drive or personal Gmail.
+### Item C4: Sports Direct organisation chart
+
+- **Date:** 2 December 2026 (13:34:41 UTC, Library creation metadata).
+- **Course, unit and level:** Not established. **Tool:** ChatGPT Library, model-generated flag.
+- **Audience:** Not established (teaching purpose inferred from subject matter only).
+- **Input and prompt:** Not verified. **Output:** Organisation chart image (`/Sports Direct Organizational Chart.png`).
+- **Checking, accuracy, student use, outcomes and workload:** Not established. No claim that the chart accurately represents the company.
+- **Location:** ChatGPT Library root (internal file ID redacted).
+- **Confidence:** CONFIRMED metadata; contents UNREAD.
+
+### Item C5: Sandpiper Bay revised text
+
+- **Date:** 4 December 2026 (14:49:38 UTC, Library creation metadata).
+- **Course, unit and level:** Not established. **Tool:** ChatGPT Library, model-generated flag.
+- **Audience:** Not established.
+- **Input:** A Library record named `Sandpiper Bay Fix StayDesk.pptx` exists, but its use as input is inferred from matching names. Prompt not verified.
+- **Output:** Revised text file (`/Sandpiper Bay - Revised Text.txt`).
+- **Checking, student use, outcome and workload:** Not established.
+- **Location:** ChatGPT Library root (internal file IDs redacted).
+- **Confidence:** CONFIRMED metadata; contents UNREAD.
+
+### Item C6: Sandpiper Bay hotel illustration
+
+- **Date:** 4 December 2026 (15:10:59 UTC, Library creation metadata).
+- **Course, unit and level:** Not established. **Tool:** ChatGPT Library, model-generated flag.
+- **Audience:** Not established. **Input and prompt:** Not verified.
+- **Output:** Hotel image record (`/Sandpiper Bay Hotel by the Sea.png`).
+- **Checking, student use, outcome and workload:** Not established.
+- **Location:** ChatGPT Library root (internal file ID redacted).
+- **Confidence:** CONFIRMED metadata; contents UNREAD.
+
+### Item C7: Editorial feedback on *The Last New Initiative*
+
+- **Date:** 11 December 2026 (11:24:11 UTC, Library creation metadata).
+- **Course:** Not applicable (FE leadership writing). **Tool:** ChatGPT Library, model-generated flag.
+- **Audience:** Author (inferred from editorial scope).
+- **Input:** Review explicitly describes supplied manuscript and outline; Library records include `book-lulu-a5 (1).docx` and `The Last New Initiative - Book Outline & Implementation Plan.docx`. Original prompt not independently verified.
+- **Output:** Visible excerpts recommend changes to professional autonomy, governance, milestone consistency, workload measurement, and distinction between observed evidence and projections. The review states that neither source document was edited.
+- **Author checking, student use, outcome and comparative workload:** Not established.
+- **Location:** ChatGPT Library (`/The Last New Initiative - Editorial Feedback.docx`; internal file and Library IDs redacted).
+- **Confidence:** CONFIRMED generated artefact and visible excerpts; does not establish autonomous agent drafting.
+
+## 5. Answers to the four specific questions
+
+- **a. Were the T-Level lesson quiz model answers AI-drafted?** Not established in Google Workspace or ChatGPT Library. Searches across Google Drive, personal Gmail and ChatGPT Library did not locate the T-Level lesson quiz with 1/3/6/12-mark model answers.
+- **b. Is the "no AI" worksheet wording his or the department's?** Not established in Google Workspace or ChatGPT Library. The BTEC Unit 1 sheets containing `"do not use any version of AI, including Grammerly"` were not found in either source. Only standard Pearson learner and assessor AI declarations were found in Google Drive (`btec-assessment-record-U1A2 BLANK`).
+- **c. Did students use the NotebookLM episodes? Any feedback?** Not established in Google Workspace or ChatGPT Library. Searches for NotebookLM, podcast, and audio overview returned no files or emails in personal Drive, Gmail or ChatGPT Library.
 - **d. Is there evidence of AI agents being used to draft his books?**
-  - *Google Workspace:* No direct evidence of AI agents drafting text. One book planning document was found in Google Drive (`The Last New Initiative - Book Outline & Implementation Plan`), plus personal receipts for Anthropic API credits (1 December 2026) and ChatGPT Plus (12 December 2026) confirming tool access.
-  - *GitHub repository (see section 6):* CONFIRMED that AI coding agents (Claude / Claude Opus 5.5 and Antigravity) were used in the repository to import/split Book 1's Word draft into chapter files (`77954a0`), scaffold `SLT_Book`'s chapter skeleton from the imported outline docx (`359380e`, `1d0ab0e`), and plan/scaffold `AI_Book`'s chapter briefs (`c0f40bc`). The git history does **not** show whether Book 1's source Word draft (`archive/2026-11-30-original-import.docx`) or Book 2's source outline (`archive/2026-12-11-slt-outline-import.docx`) were AI-drafted.
+  - *ChatGPT Library:* CONFIRMED AI-generated editorial feedback (`/The Last New Initiative - Editorial Feedback.docx`, 11 December 2026, explicitly stating neither source document was edited) and print/cover production files for Book 1 (12 and 30 November 2026). Autonomous agent manuscript drafting is not established in ChatGPT Library.
+  - *Google Workspace:* CONFIRMED book outline document (`The Last New Initiative - Book Outline & Implementation Plan`) and personal subscriptions/credits (Anthropic API, ChatGPT Plus); no direct evidence of AI agents drafting text.
+  - *GitHub repository (section 7):* CONFIRMED that AI coding agents (Claude / Claude Opus 5.5 and Antigravity) were used to import and split Book 1's Word draft into chapter files (`77954a0`), scaffold `SLT_Book`'s chapter skeleton from the imported outline docx (`359380e`, `1d0ab0e`), and plan/scaffold `AI_Book`'s chapter briefs (`c0f40bc`). Git history does **not** establish whether Book 1's source Word draft (`archive/2026-11-30-original-import.docx`) or Book 2's source outline (`archive/2026-12-11-slt-outline-import.docx`) were AI-drafted.
 
-## 5. Gaps still open
+## 6. Gaps still open
 
-- **College accounts and VLEs:** Teaching materials, BTEC Unit 1 assignment sheets (including the "no AI, including Grammerly" wording), T-Level lesson quizzes (1/3/6/12-mark model answers), student feedback, college AI policies, and any malpractice correspondence are likely held in the college Microsoft 365 account (OneDrive, SharePoint, Teams, Outlook) or VLE rather than personal Gmail/Drive.
-- **AI tool histories:** Prompts, outputs, and iteration histories for ChatGPT, Gemini, NotebookLM (including the December 2024 T-Level audio series), Claude, and Copilot are not stored in Google Drive or Gmail (apart from the single exported Google Sheet `can you give me a SOW for the missing elements in...`).
-- **File metadata:** Google Workspace search results did not expose exact file creation or last-modified timestamps for Google Drive documents, so dates for several Drive files could only be recorded where they appeared inside the document text.
+- **College accounts and VLEs:** Teaching materials, BTEC Unit 1 assignment sheets (including the "no AI, including Grammerly" wording), T-Level lesson quizzes (1/3/6/12-mark model answers), college AI policy, student feedback, and any malpractice correspondence are not in personal Google Workspace or ChatGPT Library and likely sit in college Microsoft 365 (OneDrive, SharePoint, Teams, Outlook) or the VLE.
+- **AI tool histories and transcripts:** Full ChatGPT conversation transcripts, original prompts, Gemini/Gems, NotebookLM (including the December 2024 T-Level audio series), Claude projects/chats, Copilot, and other EdTech AI tool histories remain unavailable.
+- **Contents and classroom outcomes:** ChatGPT Library items marked UNREAD were confirmed by metadata only; original prompts, accuracy checks, course attribution, classroom use, student feedback, and comparative AI versus manual workload measurements remain unverified.
+- **File metadata:** Google Workspace search results did not expose exact file creation or last-modified timestamps for Google Drive documents.
 
-## 6. Repository addendum (GitHub `tom-landy/initiative_initiative`)
+## 7. Repository addendum (GitHub `tom-landy/initiative_initiative`)
 
 Checked directly from git history on 15 December 2026:
 
 - `77954a0` (30 November 2026, branch `claude/funny-bohr-fmhsjx` / `HEAD`): Authored by `Claude` (`Co-Authored-By: Claude Opus 5.5`). Imported `archive/2026-11-30-original-import.docx`, split it into one Markdown file per chapter, and added build/check scripts, `CLAUDE.md`, `notes/outline.md`, and `notes/canon.md`.
 - `359380e` and `1d0ab0e` (11 December 2026, branch `SLT_Book`): Authored by `Claude` (`Co-Authored-By: Claude Opus 5.5`). Built the chapter skeleton of *The Last New Initiative* from `archive/2026-12-11-slt-outline-import.docx` and set up `README.md` as the agent start/finish point.
 - `c0f40bc` (15 December 2026, branch `AI_Book`): Authored by `Antigravity`. Branched `AI_Book` from `77954a0`, planned five parts, 14 chapters and 6 appendices, and created chapter/appendix briefs, `book.txt`, `notes/outline.md`, `notes/canon.md`, `CLAUDE.md` and `README.md`.
-- **Boundary of what this proves:** Confirmed AI-agent workflow for manuscript structuring, planning, and parallel-agent repo infrastructure across all three book branches; does not establish whether the author's original Book 1 prose or Book 2 outline docx were drafted with AI.
+- **Boundary of what this proves:** Confirmed AI-agent workflow for manuscript structuring, editorial review (via ChatGPT Library), print/cover production, and parallel-agent repo infrastructure across all three book branches; does not establish autonomous AI prose drafting of Book 1's original Word manuscript or Book 2's source outline.

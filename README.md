@@ -54,11 +54,11 @@ Status values: Brief only, In progress, First draft, Revised, Final.
 ## Open items
 
 - Confirm working title (*The AI Initiative*) and subtitle (*Stop letting AI do the thinking*) with the author.
-- Unresolved author evidence questions from `notes/author-ai-evidence-log.md` (college M365, VLE, AI tool histories and local machine not yet searched):
+- Unresolved author evidence questions from `notes/author-ai-evidence-log.md` (college M365, VLE, full AI transcripts and local machine not yet searched):
   - Were the T-Level lesson quiz 1/3/6/12-mark model answers AI-drafted?
   - Is the BTEC Unit 1 "do not use any version of AI, including Grammerly" worksheet wording the author's or the department's?
   - Did students use the December 2024 NotebookLM T-Level audio episodes, and is there any student feedback?
-  - Were the BTEC Unit 1 `Lesson Plan 2526` to `2526_b` drafts AI-assisted, and was the T-Level E3/E6/E7 AI-generated SOW edited and taught live?
+  - Were the BTEC Unit 1 `Lesson Plan 2526` to `2526_b` drafts AI-assisted, and were the T-Level E3/E6/E7 AI-generated SOW and ChatGPT-generated teaching/case-study files (Sports Direct organisation chart, Sandpiper Bay text and illustration) verified and used in class?
 - Author's classroom AI trial data (teacher time log for ch06, one-term classroom pilot results and honest failures for ch10, worked Hallucination Test transcript for ch11): not yet gathered.
 - Employer conversations on the Junior Competence Paradox and T-Level placement AI expectations (ch12, ch13): not yet done.
 - Foreword: not yet commissioned.
@@ -70,5 +70,6 @@ Status values: Brief only, In progress, First draft, Revised, Final.
 
 Newest first. One line per task: date, branch, what changed.
 
+- 2026-12-15, `AI_Book`: Merged sanitized ChatGPT Library audit into `notes/author-ai-evidence-log.md` (redacting internal file IDs and an employer acronym in a personal CV filename), updated `notes/canon.md`, ch06 brief, and README open items.
 - 2026-12-15, `AI_Book`: Added sanitized `notes/author-ai-evidence-log.md` (Google Workspace audit plus GitHub repository addendum answering question 4d), updated `notes/canon.md`, linked confirmed evidence and open checks into ch06, ch07, ch08 and ch10 briefs, and updated README open items.
 - 2026-12-15, `AI_Book`: Branched from Book 1 (`77954a0`). Planned five parts, 14 chapters and 6 appendices for the AI-in-education book. Created chapter and appendix briefs, `book.txt`, `notes/outline.md`, `notes/canon.md`, `CLAUDE.md` and `README.md`.
