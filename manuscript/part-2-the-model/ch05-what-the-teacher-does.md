@@ -21,3 +21,14 @@
 > - Earlier ChatGPT and Drive items (`notes/author-ai-evidence-log.md` G4, C4 to C6) as further examples, with their open checks: whether the E3, E6 and E7 sheet was edited and taught, and whether the Sandpiper Bay material (now linked to a T-Level deck, CD section 8) was checked.
 >
 > - Close on the sticky-note line: stop letting AI do the thinking.
+>
+> **Section plan (about 3,000 words)**
+>
+> 1. **One summer, one course** (400). May to July 2026: T-Level core and BTEC units built with an AI; the overnight prompt; 89 recap quizzes by script. Evidence: CD 7.1, 3.12.
+> 2. **Draft: what I handed over** (400). Decks, directed study, booklets, mock papers and mark schemes, mark book formulas, calendars, emails (CD 6 counts). What he took back or never handed over (CD 7.6).
+> 3. **Verify: what it got wrong that I caught** (450). Invented career details, wrong wage band, wrong sector, wrong unit, wrong claims in a course review (CD 7.3). Each was caught because he knew the content.
+> 4. **Verify: what I got wrong that it caught** (400). Mark book formulas, errors in his own papers, out-of-date figures in directed study, a placement booklet with no hours log (CD 7.4). Checking runs both ways.
+> 5. **Own: voice** (350). "Remove language that is clearly AI"; AI-sounding phrasing stripped from a leadership proposal; his own email wording kept (CD 7.5).
+> 6. **Own: the hard cases** (450). Model paragraphs in a student's voice (CD 3.11, `32ba9fa2`); case studies invented for an employer (`7930522b`); the build he would check in the morning. Name what each risks.
+> 7. **The Teacher Verification Rule, and where I broke it** (300). State the rule. Then CD 7.9. **Pending author decision: do not draft this section until it is made.**
+> 8. **Workload without numbers** (250). No timings exist (CD 7.10). The signals that do (the usage rule `a001e6d0`, `90c0a0ad`). Start a time log (appendix F). Close.

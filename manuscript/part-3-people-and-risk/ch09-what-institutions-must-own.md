@@ -17,3 +17,12 @@
 > - **Verify**: no adoption rates, no observation tick-boxes. Measure teacher hours (the record has none, CD 7.10) and student cold-task understanding.
 >
 > - Close on the sticky-note line: stop letting AI do the thinking.
+>
+> **Section plan (about 2,000 words)**
+>
+> 1. **No policy, a workshop, and a teacher paying his own way** (400). No college AI policy found (CD 5; check college Microsoft 365 first); the 2024 workshop advice (GL G3); his own tools and hosting (`489e5d20`).
+> 2. **Leaders read AI too** (450). A qualification-change proposal drafted with AI (`951c9d00`); a self-assessment answer on estimated figures (`f24ab81e`); a fabricated employer encounter flagged in appraisal paperwork (`830d59e5`); minutes with listed assumptions (`86323f06`, `2255d635`).
+> 3. **Bound** (350). A one-page policy (appendix E); no detector-only malpractice decisions. His threshold email as what happens without one.
+> 4. **Train** (300). Protected time for course teams. His summer build was done in his own time on his own tools; what that hid from the college.
+> 5. **Buy carefully** (250). The five-question vendor screen.
+> 6. **Verify the right things** (250). No adoption rates or observation tick-boxes. Teacher hours and cold-task understanding. Close.

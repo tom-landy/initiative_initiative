@@ -15,3 +15,11 @@
 > - BTEC Unit 8 mock interviews and the 315-hour T-Level placement: asking about an employer's AI and data rules on day one, and how `ask, close, prove` prepares students for workplace judgement. (Author input still needed: candid views from placement employers. The record has employer contacts but no employer views on AI.)
 >
 > - Close on the sticky-note line: stop letting AI do the thinking.
+>
+> **Section plan (about 1,800 words)**
+>
+> 1. **Case studies I made up for an employer** (350). Eleven invented placement case studies, labelled illustrative, because he had none (`7930522b`). What that says about evidence of placement learning.
+> 2. **What I caught, and why** (350). Every error he caught he already knew enough to see (CD 7.3, `14995522`).
+> 3. **The Junior Competence Paradox** (400). From his recruitment career: firms automate entry-level work yet need people who can check it. You cannot supervise a machine in a field you never learned.
+> 4. **What employers hire for now** (300). Framing problems, checking claims, explaining without a screen, learning tools.
+> 5. **Placements and interviews** (400). Unit 8 mock interviews, the 315-hour placement, employer outreach in the record (`813038b5`, `46ce3915`). Author input needed: employer views on AI. Close.

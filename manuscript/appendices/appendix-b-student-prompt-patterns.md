@@ -10,3 +10,8 @@
 >   - Exam command-word drill (define, explain, analyse, evaluate).
 >
 > - Include a short reminder box on checking hallucinations against the course library before trusting any reply.
+>
+> **Section plan (about 600 words)**
+>
+> 1. **Five patterns** (500). Each with the prompt, the close step and the prove step. Mark each untested until run in class.
+> 2. **Hallucination check box** (100). Check every reply against the course library and specification.

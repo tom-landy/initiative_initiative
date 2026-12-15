@@ -16,3 +16,8 @@
 > - Each card carries the author's working rules (CD 7.6): new files, never edits to the original; structure agreed before building; heavy outputs flagged first.
 >
 > - Every card ends with a `- [ ]` Teacher Verification Rule checklist: accuracy, specification alignment, voice, and no student personal data entered.
+>
+> **Section plan (about 700 words)**
+>
+> 1. **Seven cards** (600). One per workflow listed in the brief, each with inputs, steps and the checks he actually used.
+> 2. **Verification checklist** (100). `- [ ]` accuracy, specification, voice, no student personal data.

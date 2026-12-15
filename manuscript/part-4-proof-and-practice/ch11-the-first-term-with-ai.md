@@ -17,3 +17,12 @@
 > - Handling breaches calmly. Contrast his November email (CD 3.15) with an explain-back approach, and keep formal JCQ escalation for clear, documented cases.
 >
 > - Close on the sticky-note line: stop letting AI do the thinking.
+>
+> **Section plan (about 2,000 words)**
+>
+> 1. **Built in summer, fixed in November** (450). Problems found after teaching began: an Element 1 paper with Element 2 content (`6e20dbbc`), errors in a practice paper (`1d8091a9`), a question pointing at one students had not seen (`1344975d`).
+> 2. **Start smaller than I did** (300). One unit, one routine, one course team.
+> 3. **Week one: the Hallucination Test** (450). Ten minutes, one real specification question, the mark scheme. Real errors from the record as examples (CD 3.13, `14995522`, `d82e8c34`). Author input needed: one live classroom run.
+> 4. **Weeks two to six** (300). One prompt pattern modelled live, first cold checks, first Check-In Vivas, a log of copy and paste.
+> 5. **A prompt pack from rules that worked** (250). Built from CD 7.6; appendices B and C.
+> 6. **Breaches without theatre** (250). His November email against an explain-back approach; formal JCQ steps only for clear cases. Close.

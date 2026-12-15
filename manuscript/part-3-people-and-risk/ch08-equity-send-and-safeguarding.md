@@ -15,3 +15,12 @@
 > - Safeguarding and data protection (verify current DfE KCSIE, DfE generative AI guidance and ICO / UK GDPR guidance): personal data, EHCPs and disclosures kept out of unapproved tools; filtering and monitoring; deepfakes; young people using chatbots as confidants. The last two have no case in the record; label them as not from his practice.
 >
 > - Close on the sticky-note line: stop letting AI do the thinking.
+>
+> **Section plan (about 2,000 words)**
+>
+> 1. **A frame that does not answer for them** (350). The writing frame for a student with learning differences; "Don't answer it for them"; tick boxes removed as "patronising" (`980fee57`). Extra-time evidence gathered in a first lesson (`c1278e8b`).
+> 2. **Gains, with the boundary** (350). Checklists for executive function, reading-level versions, vocabulary help. Support access to the task, never replace the thinking.
+> 3. **Who pays** (300). A teacher paying for several AI tools himself (GL G6 to G9); students on free plans (`a35c2479`).
+> 4. **Detector bias** (300). Who false positives hit hardest; link to his detector cases (CD 3.15). Verified studies only.
+> 5. **Data I should not have shared** (400). CD 7.9. **Pending author decision and a check of the college's data protection position. Do not draft until decided.**
+> 6. **Safeguarding beyond data** (300). Filtering and monitoring, deepfakes, chatbots as confidants. Not from his practice; verify DfE KCSIE and ICO guidance. Close.

@@ -17,3 +17,12 @@
 > - Reframe: the problem is treating unsupervised take-home prose as proof of learning. Preview the **Check-In Viva**, which his own viva sheets already point towards (CD 3.11).
 >
 > - Close on the sticky-note line: stop letting AI do the thinking.
+>
+> **Section plan (about 2,200 words)**
+>
+> 1. **75 per cent** (400). His November 2026 email: a 75 per cent Turnitin score, a 30 per cent ceiling, and "it's from Turnitin, so we are taking it as "true" internally". The October report split into chunks for a checker. Evidence: CD 3.15. Student anonymous, never quoted.
+> 2. **What the AI told me, and what I kept** (300). Claude's objections (score is not proof; a threshold teaches students to beat the detector; declarations trigger malpractice procedure). His final version kept the threshold and added the evidence in the work. Told straight.
+> 3. **Why the score cannot carry the weight** (450). How detectors score, how easily they are fooled, false positives and who they hit hardest (EAL, neurodivergent, structured writers). Verified studies only (Liang et al., Weber-Wulff et al.).
+> 4. **What did count as evidence** (450). Chatbot instructions left in the text and a ChatGPT link parameter (CD 3.15); a phrase-by-phrase comparison where his challenge lowered a rating (CD 3.9); the malpractice procedure before telling home (CD 3.14).
+> 5. **The cost of detective work** (300). Time, trust, unwinnable rows. Outcomes of his cases are unknown; say so (CD 5).
+> 6. **The real failure** (300). Book 1 chapter 5's autumn dilemma: polished prose proves nothing either way. The problem is take-home prose as proof. Preview the Check-In Viva and his viva sheets (CD 3.11). Close.

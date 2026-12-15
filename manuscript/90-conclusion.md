@@ -13,3 +13,10 @@
 > - A Monday-morning challenge for a classroom teacher, a Head of Section and a senior leader. For the teacher, start a time log (CD 7.10).
 >
 > - Final line: stop letting AI do the thinking.
+>
+> **Section plan (about 800 words)**
+>
+> 1. **Back to the morning** (250). Return to the overnight prompt: what he would hand over again, what he would keep.
+> 2. **Three sides** (250). Teachers, students, institutions, in that order.
+> 3. **Monday challenges** (200). Teacher: start a time log. Head of Section: one unit, one routine. Senior leader: one page of policy.
+> 4. **Final line** (100). Stop letting AI do the thinking.

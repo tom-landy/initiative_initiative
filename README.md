@@ -73,6 +73,7 @@ Status values: Brief only, In progress, First draft, Revised, Final.
 
 Newest first. One line per task: date, branch, what changed.
 
+- 2026-12-15, `ai-evidence-led-structure`: Added a section plan with word counts to every chapter, the introduction, conclusion and appendices (about 34,600 words in all), each section tied to evidence in the author's record; word budget table in `notes/outline.md`.
 - 2026-12-15, `ai-evidence-led-structure`: Added `notes/author-ai-evidence-claude-and-drive.md` (Drive, Gmail and the full Claude chat history: 190 school chats, every reference checked, public-safe) and `notes/evidence-map.md`. Rewrote every chapter brief, the introduction, conclusion and appendices C and F to open from the author's record. Swapped ch05 and ch06 (teacher before student). Updated `notes/outline.md`, `notes/canon.md` (chapter columns, Book 1 pilot warning, new confirmed evidence), a pointer in `notes/author-ai-evidence-log.md`, and open items.
 - 2026-12-15, `AI_Book`: Merged sanitized ChatGPT Library audit into `notes/author-ai-evidence-log.md` (redacting internal file IDs and an employer acronym in a personal CV filename), updated `notes/canon.md`, ch06 brief, and README open items.
 - 2026-12-15, `AI_Book`: Added sanitized `notes/author-ai-evidence-log.md` (Google Workspace audit plus GitHub repository addendum answering question 4d), updated `notes/canon.md`, linked confirmed evidence and open checks into ch06, ch07, ch08 and ch10 briefs, and updated README open items.

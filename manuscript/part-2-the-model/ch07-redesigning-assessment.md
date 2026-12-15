@@ -15,3 +15,13 @@
 > - Plain-English JCQ summary (verify the latest edition), grounded in the real awarding body documents (`notes/author-ai-evidence-log.md` G1 and G2). Contrast blanket template bans (CD 4b: probably a department template he adapted) with workable authentication.
 >
 > - Close on the sticky-note line: stop letting AI do the thinking.
+>
+> **Section plan (about 2,400 words)**
+>
+> 1. **The papers I built with AI** (400). Mock papers, mark schemes, grade boundaries labelled as judgement (`c1b87806`); errors found in his own papers before and after sitting (`1d8091a9`, `6e20dbbc`).
+> 2. **Marking with a machine** (400). Criteria judgements with AI, and the model paragraph in a student's voice (CD 3.11). What a teacher must still read himself.
+> 3. **Access arrangements and the words that matter** (200). Evidence drafted with AI and the warning about "would benefit from" (`c695af6e`).
+> 4. **What held up as proof** (350). Hand-worked checks and live questions (CD 3.17), handwritten directed study, viva sheets, evidence in the work itself (CD 3.15).
+> 5. **Four pillars** (350). Staged checkpoints, short cold tasks, the Check-In Viva, local or placement-specific tasks. Appendix D.
+> 6. **Five course types** (450). BTEC coursework and T-Levels from his record (template sanctions CD 3.5; employer-set project packs `813038b5`). A-Level, GCSE resits and practical courses labelled as not from his practice.
+> 7. **JCQ in plain English** (250). From the real awarding body documents (GL G1, G2); blanket bans versus workable authentication (CD 4b). Verify latest JCQ edition. Close.

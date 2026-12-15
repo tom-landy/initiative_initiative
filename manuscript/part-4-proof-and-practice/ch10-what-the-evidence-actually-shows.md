@@ -17,3 +17,12 @@
 > - A lean one-term pilot (appendix F), designed around the gaps in his own record: a teacher time log from week one, cold unseen checks before and after, Check-In Viva sampling, and stop or continue thresholds. Use the evidence questions still open (NotebookLM episodes, the E3, E6 and E7 sheet, the 2024 workshop actions) as worked examples of questions the record cannot yet answer.
 >
 > - Close on the sticky-note line: stop letting AI do the thinking.
+>
+> **Section plan (about 2,200 words)**
+>
+> 1. **The only dataset I own** (400). What the record shows (volume, timing, errors, checking) and what it cannot (time saved, learning, use in class). CD 6, 7.10.
+> 2. **What did not work** (450). The two error lists (CD 7.3, 7.4) and the documents the AI made that he could not find again (`f8ad0a85`, `93929ad2`, `3286b128`).
+> 3. **The numbers I cannot use** (350). Book 1's pilot figures (CD 3.16). **Pending author decision: original records or withdrawal.**
+> 4. **Four kinds of claim** (500). Cognitive science; early AI studies (sample sizes, durations); vendor and survey claims; what nobody knows. Verified sources only.
+> 5. **A pilot built around my gaps** (350). Time log from week one, error log both ways, which resources were used, cold checks, viva sampling, stop or continue thresholds. Appendix F.
+> 6. **Open questions** (150). NotebookLM episodes, the E3, E6 and E7 sheet, the 2024 workshop actions. Close.

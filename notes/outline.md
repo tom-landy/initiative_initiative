@@ -52,3 +52,33 @@ One entry per section. Update the entry when you change a chapter's argument, op
 - **Conclusion: Keep the thinking human.** Returns to the record: what the author handed over, what he kept, what he would keep next time. The three sides in evidence order. Monday-morning challenge, including starting a time log.
 - **Appendices A to F.** The Thinking Test and student charter addendum (A), student prompt patterns for `ask, close, prove` (B), teacher workflow cards for `draft, verify, own`, built from workflows in the author's record (C), assessment redesign and JCQ checklist (D), one-page college AI policy and vendor audit (E), one-term AI pilot and measurement plan (F).
 - **References.** Harvard style, alphabetical. Starts from Book 1's list; prune unused entries and add verified AI, cognitive science, and UK regulatory sources as chapters are drafted.
+
+## Word budget
+
+Each chapter file carries a section plan with these totals. Keep the sum inside 30,000 to 35,000.
+
+| Section | Words |
+|---|---|
+| Introduction: The fastest shortcut in the room | 1,800 |
+| Chapter 1. Panic, hype, and the next September initiative | 2,000 |
+| Chapter 2. The cognitive offloading trap | 2,000 |
+| Chapter 3. Why catching them does not work | 2,200 |
+| Chapter 4. The thinking test: Friction in the right place | 2,000 |
+| Chapter 5. Draft, verify, own: What the teacher does and stops doing | 3,000 |
+| Chapter 6. Ask, close, prove: What the student does | 2,000 |
+| Chapter 7. Proof without policing: Redesigning assessment | 2,400 |
+| Chapter 8. Equity, SEND, EAL, and safeguarding | 2,000 |
+| Chapter 9. Bound, train, verify: What leaders and colleges must own | 2,000 |
+| Chapter 10. What we know, what we don't, and how to pilot it | 2,200 |
+| Chapter 11. The first term: Setting the rules and building the habit | 2,000 |
+| Chapter 12. Beyond college: Work, recruitment, and the junior paradox | 1,800 |
+| Chapter 13. Talking to students, parents, and employers | 1,800 |
+| Chapter 14. Hard questions from the staff room and SLT table | 1,800 |
+| Conclusion: Keep the thinking human | 800 |
+| Appendix A. The thinking test and classroom AI rules | 400 |
+| Appendix B. Student prompt patterns for ask, close, prove | 600 |
+| Appendix C. Teacher workflow cards for draft, verify, own | 700 |
+| Appendix D. Assessment redesign and JCQ compliance checklist | 400 |
+| Appendix E. One-page college AI policy template and vendor audit | 400 |
+| Appendix F. One-term AI pilot and measurement plan | 300 |
+| **Total** | **34,600** |

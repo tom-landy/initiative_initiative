@@ -15,3 +15,13 @@
 > - State the evidence position: the author's record (what it shows and what it cannot show, CD 7.10), durable cognitive science, early AI studies, UK regulatory guidance (JCQ, DfE, Ofqual) and vendor claims are kept apart. Tools are named by category so the book does not date within a year.
 >
 > - Roadmap. Part two now runs teacher first, then student, because that is the order the evidence came in: most of the author's AI use was his own production work, and the student side is mostly seen through his rules and cases.
+>
+> **Section plan (about 1,800 words)**
+>
+> 1. **Check it all in the morning** (350). Open on the June 2026 prompt, verbatim: "Do not wait for my approval, please just create the work & I will check it all in the morning." What he found the next morning is not recorded. That gap is the book's question: who checked, and what did the checking cost? Evidence: CD 7.1, `894d42c6`.
+> 2. **The record** (300). 190 school chats with one AI tool, what they were for (CD 6 counts), and what the record cannot show: no timings, almost no outcomes (CD 7.10). Say plainly that all three books, this one included, were drafted with AI agents (CD 3.16, 3.20, 3.21).
+> 3. **Who I am** (300). Imrion, the startup at twenty-three, M&S, Lidl, Carphone Warehouse, recruitment director roles, then BTEC and T-Level teaching from 2023. Not neutral: a heavy user who kept the receipts, including the ones that do not flatter him.
+> 4. **Book 1 in one page** (400). Self-contained summary of `plan, do, prove`, `build, set, check`, `close it and prove it` and the three-sided charter, so a new reader needs nothing else.
+> 5. **Three books, three lines** (150). Stop doing the learning for students; stop doing the thinking for teachers; stop letting AI do the thinking.
+> 6. **How to read the evidence here** (200). The four kinds of claim (his record, cognitive science, early AI studies, vendor claims). CONFIRMED versus INFERRED. Tools named by category.
+> 7. **The map** (100). Five parts, teacher before student because that is the order the evidence came in. Close on the sticky-note line.

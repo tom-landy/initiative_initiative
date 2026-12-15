@@ -24,3 +24,8 @@
 > - End with the smallest step for Monday morning: the ten-minute **Hallucination Test** with one class, one real specification question and its mark scheme.
 >
 > - Close on the sticky-note line: stop letting AI do the thinking.
+>
+> **Section plan (about 1,800 words)**
+>
+> 1. **Fifteen questions** (1650). About 110 words each, answered from the record where it can be, with a chapter pointer. The list is in the brief above; question 3 (hypocrisy) and 15 (who checks the summer build) get the most direct answers.
+> 2. **Monday morning** (150). The ten-minute Hallucination Test with one class. Close.
