@@ -2,12 +2,16 @@
 
 > **Brief from the outline. Draft over it and delete it when the chapter is written.**
 >
-> - Practical, plain-English scripts adapted directly to the conversations teachers and leaders actually dread (paralleling Book 1 chapter 14):
->   1. **First lesson with students**: why we do not ban AI, why it cannot write your work, and how the Check-In Viva works ("if you can explain it cold, you own it").
->   2. **The difficult authenticity conversation**: what to say when submitted work reads unlike a student's usual writing, staying calm, avoiding detector scores or accusations, and using a two-minute live explain-back instead.
->   3. **Parents' evening and letters home**: answering "my child uses ChatGPT to revise, is that cheating?" and explaining how families can support `ask, close, prove` at home without buying expensive subscriptions.
->   4. **Talking to T-Level placement employers**: agreeing clear boundaries on company data, confidentiality and appropriate AI use during industry placements.
+> Evidence references: "CD" is `notes/author-ai-evidence-claude-and-drive.md` (section numbers, or eight-character chat references from its section 6). See also `notes/evidence-map.md`.
 >
-> - Keep every script short enough to read aloud in two minutes and free of policy jargon.
+> - **Build the scripts from his real messages, not from scratch.** The record holds dozens of emails drafted with AI to students, parents and employers (CD section 6: 13 chats for parents, 10 for employers, and many emails to students). Use the patterns, not the people: no names, no quoting students or parents. Note where he kept his own wording over the AI's (CD 7.5) and what the AI added that he cut or kept.
+>
+> - Scripts, each short enough to read aloud in two minutes:
+>   1. **First lesson with students**: why AI is not banned, why it cannot write your work, how the Check-In Viva works.
+>   2. **The authenticity conversation**: start from his November email (CD 3.15) as the "before", and rewrite it around the evidence in the work and a two-minute explain-back as the "after".
+>   3. **Letters home and parents' evening**: from his email home about AI-made directed study (CD 3.14) and his attendance and catch-up emails.
+>   4. **Placement employers**: data, confidentiality and AI use during placement, from his employer outreach (CD `46ce3915`, `c0fa8929`).
+>
+> - Keep every script free of policy jargon.
 >
 > - Close on the sticky-note line: stop letting AI do the thinking.

@@ -2,12 +2,16 @@
 
 > **Brief from the outline. Draft over it and delete it when the chapter is written.**
 >
+> Evidence references: "CD" is `notes/author-ai-evidence-claude-and-drive.md` (section numbers, or eight-character chat references from its section 6). See also `notes/evidence-map.md`.
+>
 > - Return to the author's twenty years in tech, retail management and director-level recruitment (paralleling Book 1 chapter 12).
 >
-> - Introduce the **Junior Competence Paradox**: employers across business, finance, marketing, administration and tech are automating entry-level drafting and research, yet they still need junior hires with enough real domain knowledge to spot errors, challenge nonsense, check compliance and take responsibility for the finished output. You cannot supervise a machine in a field you never learned yourself.
+> - **Lead with the employer work in the record.** Evidence: CD section 6 (employer-set project packs, `813038b5`; a curriculum overview for an employer, `f9dae1b2`; outreach to placement hosts, `46ce3915`, `7e44fb63`, `4ae551b0`; a degree apprenticeship guide with a wrong wage band he caught, `14995522`). Then the uncomfortable one: eleven placement case studies invented for an employer because he had none to share, labelled illustrative (`7930522b`).
 >
-> - What employers are actually hiring for now: not students who can type a vague prompt and paste the reply, but young people who can frame a problem clearly, verify claims against real company policies and data, explain their reasoning without a screen in front of them, and learn new tools independently as jobs shift.
+> - **The Junior Competence Paradox, shown on the author first.** Every error he caught in CD 7.3 he caught because he already knew the content. Every error he missed, or that the AI caught in his work (CD 7.4), shows the limit. Employers automating entry-level work still need people who can do that checking.
 >
-> - Connect directly to BTEC business briefs, mock interviews (Unit 8 Recruitment and Selection) and the 315-hour T-Level industry placement: how students should ask about an employer's AI and data-confidentiality rules on day one of placement, and how `ask, close, prove` prepares them for real workplace judgement. (Author input needed: short candid perspectives from local T-Level placement employers or hiring managers.)
+> - What employers are hiring for: framing a problem, verifying claims against real policy and data, explaining reasoning without a screen, learning new tools.
+>
+> - BTEC Unit 8 mock interviews and the 315-hour T-Level placement: asking about an employer's AI and data rules on day one, and how `ask, close, prove` prepares students for workplace judgement. (Author input still needed: candid views from placement employers. The record has employer contacts but no employer views on AI.)
 >
 > - Close on the sticky-note line: stop letting AI do the thinking.

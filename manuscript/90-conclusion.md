@@ -2,10 +2,14 @@
 
 > **Brief from the outline. Draft over it and delete it when the chapter is written.**
 >
-> - Bring the three sides back together: students keeping `ask, close, prove`, teachers keeping `draft, verify, own`, and colleges keeping `bound, train, verify`.
+> Evidence references: "CD" is `notes/author-ai-evidence-claude-and-drive.md` (section numbers, or eight-character chat references from its section 6). See also `notes/evidence-map.md`.
 >
-> - Reconnect to *The Initiative Initiative*: AI has not made independent learning obsolete; it has made it the single dividing line between young people who can direct machines and young people who are helpless without them.
+> - Return to the record from the introduction: what the author handed over, what he kept, and what he would keep next time.
 >
-> - Short, direct Monday-morning challenge for each reader (one action for a classroom teacher, one for a Head of Section, one for a senior leader), echoing the closing rhythm of Book 1.
+> - Bring the three sides back together in the evidence order: teachers keeping `draft, verify, own`, students keeping `ask, close, prove`, colleges keeping `bound, train, verify`.
 >
-> - Final line returning cleanly to the book's central demand: stop letting AI do the thinking.
+> - Reconnect to *The Initiative Initiative*: AI has made independent learning the dividing line between young people who can direct machines and young people who are helpless without them.
+>
+> - A Monday-morning challenge for a classroom teacher, a Head of Section and a senior leader. For the teacher, start a time log (CD 7.10).
+>
+> - Final line: stop letting AI do the thinking.

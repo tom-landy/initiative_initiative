@@ -2,16 +2,18 @@
 
 > **Brief from the outline. Draft over it and delete it when the chapter is written.**
 >
-> - The honest evidence chapter (paralleling Book 1 part three and Book 2 chapter 7). Draw a bright line between four categories of claim:
->   1. Durable cognitive science (retrieval practice, spacing, desirable difficulties, cognitive load) that predicts why outsourcing thinking fails.
->   2. Early peer-reviewed empirical studies on AI tutoring, cognitive offloading and detector accuracy (cite verified studies only; note sample sizes, short durations and contexts).
->   3. Unreliable vendor claims and self-reported "hours saved" surveys that measure excitement rather than learning or audited workload.
->   4. What we genuinely do not know yet: multi-year effects on writing fluency, transfer across qualifications, and how student habits hold up once novelty wears off.
+> Evidence references: "CD" is `notes/author-ai-evidence-claude-and-drive.md` (section numbers, or eight-character chat references from its section 6). See also `notes/evidence-map.md`.
 >
-> - Be explicit about Book 1's Bexhill pilot: note honestly (matching Book 1 chapter 9) that one term with eighteen students was too short to test AI misuse or AI-assisted portfolios, so Book 1 does not prove AI resilience.
+> - **Lead with the author's record as the one dataset the book owns, and be exact about its limits.** Evidence: CD sections 6 and 7. What it can show: volume, timing, what was handed over, what went wrong, what was caught and by whom. What it cannot show: time saved, student learning, whether resources were used or emails sent (CD 7.10). Present the two error lists (CD 7.3 and 7.4) as the chapter's "what did not work" section, which the previous brief left empty.
 >
-> - Practical design for a lean one-term classroom AI pilot (cross-referencing appendix F): one course, one unit, baseline teacher time diary, cold unseen pre- and post-checks, Check-In Viva sampling, neutral student feedback and clear continue, adjust or stop thresholds.
+> - **Book 1's pilot figures. Author decision needed before drafting.** CD 3.16: the figures in `notes/canon.md` (eighteen students, mock scores 39 to 47 per cent and the rest) first appear in the reachable record as the AI's labelled invented examples, which he then confirmed as matching his data. No original pilot records were found. Before this book cites Book 1's pilot at all, the original records need to be found or the figures withdrawn. A book about not letting AI do the thinking cannot rest on numbers an AI proposed.
 >
-> - **Author input needed before drafting (`notes/author-ai-evidence-log.md`):** insert the author's own classroom AI trial results and a candid "what did not work" section once gathered, alongside confirmed evidence from college M365 and AI tool histories (e.g., whether students used the December 2024 NotebookLM T-Level episodes, whether the T-Level E3/E6/E7 AI-drafted SOW improved prep or outcomes, and how the July 2024 Bexhill Tech Teacher Workshop actions translated into live lessons). Do not infer student outcomes where none are recorded.
+> - Four categories of claim, kept apart:
+>   1. Durable cognitive science.
+>   2. Early peer-reviewed AI studies (verified only; note sample sizes and durations).
+>   3. Vendor claims and self-reported "hours saved" surveys.
+>   4. What nobody knows yet.
+>
+> - A lean one-term pilot (appendix F), designed around the gaps in his own record: a teacher time log from week one, cold unseen checks before and after, Check-In Viva sampling, and stop or continue thresholds. Use the evidence questions still open (NotebookLM episodes, the E3, E6 and E7 sheet, the 2024 workshop actions) as worked examples of questions the record cannot yet answer.
 >
 > - Close on the sticky-note line: stop letting AI do the thinking.

@@ -2,12 +2,16 @@
 
 > **Brief from the outline. Draft over it and delete it when the chapter is written.**
 >
-> - Give an honest, balanced account of who stands to gain most and lose most from AI in classrooms, avoiding both utopian claims and blanket fear.
+> Evidence references: "CD" is `notes/author-ai-evidence-claude-and-drive.md` (section numbers, or eight-character chat references from its section 6). See also `notes/evidence-map.md`.
 >
-> - Genuine gains for learners with SEND and EAL: breaking multi-step assignment briefs into manageable checklists for executive-function barriers; low-anxiety spoken or text-based practice; accessible reading-level versions of dense specifications; quick vocabulary glosses. Pair every gain with the boundary: support access to the task, never replace the thinking the task is designed to build.
+> - **Author decision needed before drafting (README open items):** CD 7.9 shows student personal data given to a consumer AI tool in a number of school chats. This is the strongest evidence the book has for this chapter. Decide whether and how to tell it, and check the college's data protection position first. Do not draft this section until that is decided.
 >
-> - Real equity harms that colleges must confront: false-positive AI detector accusations falling disproportionately on EAL and neurodivergent learners; the paid-tier gap between students (and teachers paying out of pocket for personal subscriptions such as ChatGPT Plus, Speechify, ElevenLabs or Claude API credits, per `notes/author-ai-evidence-log.md`) and those relying on free tiers or shared phones; and the quiet danger of eroding foundational reading and writing fluency among weaker writers. (If confirmed by the author, also examine whether December 2024 NotebookLM audio episodes helped accessible revision for T-Level learners.)
+> - **Lead with the support cases in the record.** Evidence: CD `980fee57` (a writing frame simplified for a student with learning differences, his instruction "Don't answer it for them", and his removal of tick boxes as "patronising"); CD `c1278e8b` (a timed writing task used partly to gather extra-time evidence); CD `c695af6e` (access arrangements wording). Pair every gain with the boundary: support access to the task, never replace the thinking it is meant to build.
 >
-> - Safeguarding and data protection in UK colleges and schools (verify latest DfE KCSIE, DfE generative AI guidance and ICO / UK GDPR rules before drafting): strict ban on pasting student PII, EHCPs or safeguarding disclosures into unapproved consumer tools; college filtering and monitoring responsibilities; deepfakes and AI-generated image abuse; and the emerging pastoral risk of lonely or vulnerable young people using AI chatbots as emotional confidants or unregulated counsellors.
+> - **The paid-tier gap, from both ends of the record.** Teacher: several personal paid AI subscriptions and credits (`notes/author-ai-evidence-log.md` G6 to G9; CD 3.1). Students: free plans (CD `a35c2479`).
+>
+> - Detector false positives and the groups they hit hardest (verified studies only), linked to his own detector cases (CD 3.15).
+>
+> - Safeguarding and data protection (verify current DfE KCSIE, DfE generative AI guidance and ICO / UK GDPR guidance): personal data, EHCPs and disclosures kept out of unapproved tools; filtering and monitoring; deepfakes; young people using chatbots as confidants. The last two have no case in the record; label them as not from his practice.
 >
 > - Close on the sticky-note line: stop letting AI do the thinking.

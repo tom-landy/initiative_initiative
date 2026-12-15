@@ -2,6 +2,8 @@
 
 *Compiled and updated 15 December 2026. Privacy note: because this repository is public, the author's personal email address, raw Gmail thread IDs, private invoice amounts, internal ChatGPT file IDs and an employer acronym in a personal teaching CV filename have been redacted while preserving every substantive date, tool, course reference, quote and confidence rating.*
 
+*Later addition (15 December 2026):* `notes/author-ai-evidence-claude-and-drive.md` searched further (personal Drive and Gmail in more depth, and the full Claude chat history). It found the NotebookLM files, the quiz answer documents and the no-AI template wording that this file's sections 5 and 6 report as not found. Its section 8 lists every point where it changes this file.
+
 ## 1. Sources searched and sources not reached
 
 ### Sources searched (read-only)

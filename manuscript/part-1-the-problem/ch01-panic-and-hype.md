@@ -2,12 +2,18 @@
 
 > **Brief from the outline. Draft over it and delete it when the chapter is written.**
 >
-> - Education has split into two unhelpful camps on AI: panic and prohibition (blocking tools, buying AI detectors, pretending students will not use chatbots on their phones) versus vendor hype (promises of ten hours saved a week, instant personalised tutoring and automated marking).
+> Evidence references: "CD" is `notes/author-ai-evidence-claude-and-drive.md` (section numbers, or eight-character chat references from its section 6). See also `notes/evidence-map.md`.
 >
-> - Commercial contrast as the chapter's spine: draw on the author's tech and retail career to show how new software actually lands in real workplaces. The first wave almost always automates broken habits faster, creates shadow use when bans fail, and takes years of workflow redesign before genuine productivity gains show up.
+> - **Lead with the author's adoption arc as the chapter's spine.** Evidence: CD 7.1 and section 6. A teacher asking in March 2026 whether he can "generate code here" becomes, by June, someone handing an AI a whole scheme of work overnight, and by December someone whose books are scaffolded by agents. Set it against how new software lands in real workplaces, from his commercial career: the first wave automates existing habits faster, use goes round the official route, and real workflow redesign comes later, if at all.
 >
-> - Why AI is rapidly turning into the newest cycle of initiative fatigue: whole-college AI launches in September, mandatory prompt workshops, shiny paid licences bolted on top of unchanged workloads and legacy policies.
+> - **Shadow use, his own.** Evidence: `notes/author-ai-evidence-log.md` G6 to G9 and CD 3.1 (personal paid subscriptions to several AI tools, paid himself); CD `489e5d20` (student activity apps hosted on his personal account at his own cost, then a request for section budget). No college AI policy was found in any reachable source (CD section 5). This is what adoption looks like when the institution has not decided anything.
 >
-> - Set up the central question that neither panic nor hype asks: who is doing the thinking?
+> - **The other camp, also his.** Evidence: CD 3.5 (no-AI warnings on assignment templates) and 3.15 (detector accounts and Turnitin thresholds). The same teacher sat in both camps at once: banning and policing for students while building at scale for himself.
+>
+> - The July 2024 workshop actions (`notes/author-ai-evidence-log.md` G3: "Use Copilot/ChatGPT to create briefs", "Critically analyse AI-generated content") as the first sign of AI arriving as an initiative.
+>
+> - Why AI is turning into the newest cycle of initiative fatigue: whole-college launches, prompt workshops, licences bolted onto unchanged workloads.
+>
+> - Set up the question neither camp asks: who is doing the thinking?
 >
 > - Close on the sticky-note line: stop letting AI do the thinking.

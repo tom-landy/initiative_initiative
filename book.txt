@@ -8,8 +8,8 @@ manuscript/part-1-the-problem/ch02-the-thinking-trap.md
 manuscript/part-1-the-problem/ch03-why-detectors-fail.md
 manuscript/part-2-the-model/00-part-opener.md
 manuscript/part-2-the-model/ch04-the-thinking-test.md
-manuscript/part-2-the-model/ch05-what-the-student-does.md
-manuscript/part-2-the-model/ch06-what-the-teacher-does.md
+manuscript/part-2-the-model/ch05-what-the-teacher-does.md
+manuscript/part-2-the-model/ch06-what-the-student-does.md
 manuscript/part-2-the-model/ch07-redesigning-assessment.md
 manuscript/part-3-people-and-risk/00-part-opener.md
 manuscript/part-3-people-and-risk/ch08-equity-send-and-safeguarding.md
