@@ -1,0 +1,7 @@
+## Appendix A. The thinking test and classroom AI rules
+
+> **Brief from the outline. Draft over it and delete it when the chapter is written.**
+>
+> - A one-page printable decision tool applying the **Thinking Test** (mechanical friction versus learning friction) for both students and teachers.
+>
+> - A short student AI charter addendum (building on Book 1 appendix B) setting out `ask, close, prove`, honest JCQ acknowledgement and the Check-In Viva expectation in plain English.

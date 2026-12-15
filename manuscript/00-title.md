@@ -1,5 +1,6 @@
-# The Initiative Initiative
+# The AI Initiative
 
-**Stop doing the learning for students**
+
+**Stop letting AI do the thinking**
 
 Thomas Landy

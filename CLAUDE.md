@@ -1,15 +1,17 @@
-# The Initiative Initiative
+# The AI Initiative
 
-Manuscript repo for *The Initiative Initiative: Stop doing the learning for students* by Thomas Landy. About 36,000 words, five parts, 15 chapters, 7 appendices.
+**Every task starts by reading `README.md` and finishes by updating it.** The README holds the status of each chapter, open items and the work log. See its "Agents: start here, finish here" section.
 
-The Markdown in `manuscript/` is the source of truth. `archive/2026-11-30-original-import.docx` is the Word file the repo was created from. It is frozen: never edit it or treat it as current.
+This is the `AI_Book` branch: *The AI Initiative: Stop letting AI do the thinking* (working title) by Thomas Landy, the AI-in-education companion to *The Initiative Initiative* (Book 1, last full text at commit 77954a0). Target 30,000 to 35,000 words, five parts, 14 chapters, 6 appendices. This branch is a separate book and must never be merged back into Book 1's branch or `SLT_Book`.
+
+The Markdown in `manuscript/` is the source of truth. Chapters currently hold their brief from the plan as a blockquote; draft over it and delete it. Files in `archive/` are frozen: never edit them or treat them as current. `archive/2026-11-30-original-import.docx` is Book 1's source.
 
 ## Layout
 
 ```
 book.txt                  reading order; the build follows this, not file names
 manuscript/
-  00-title.md, 01-introduction.md, 90-conclusion.md, references.md
+  00-title.md, 01-foreword.md, 02-introduction.md, 90-conclusion.md, references.md
   part-N-<name>/00-part-opener.md, chNN-<slug>.md
   appendices/appendix-X-<slug>.md
 notes/
@@ -27,7 +29,7 @@ Each file starts with its own heading (`# Part ...` for part openers, `## Chapte
 
 The repo is split one chapter per file so agents can work in parallel without merge conflicts.
 
-- One task, one branch, one scope. Name branches after the scope, e.g. `ch05-tighten`, `appendix-b-revise`, `refs-check`. Before starting, state which files you will touch and stay inside them.
+- One task, one branch, one scope. Name branches after the scope, e.g. `ai-ch04-draft`, `ai-appendix-b`, `ai-refs-check`. Before starting, state which files you will touch and stay inside them.
 - Do not edit a chapter outside your scope. If your change needs an edit elsewhere (a cross-reference, a repeated figure, a term), do not make it silently. List it under "Knock-on edits needed" in your PR description, or open an issue.
 - `book.txt`, `notes/canon.md` and `references.md` are shared files. Touch them only when your task needs it, keep the diff minimal, and expect to rebase.
 - Read `notes/outline.md` and `notes/canon.md` before writing. Read the neighbouring chapters before changing how a chapter opens or closes.
@@ -36,29 +38,30 @@ The repo is split one chapter per file so agents can work in parallel without me
 
 ## Cross-references
 
-Chapters refer to each other by number in prose ("chapter 7", "part one", "appendix B"). Moving, adding or removing a chapter breaks these. To restructure:
+Chapters refer to each other by number in prose ("chapter 5", "part two", "appendix B"). Moving, adding or removing a chapter breaks these. To restructure:
 
 1. Rename the file and update `book.txt`.
 2. Update the `## Chapter N.` heading.
-3. `grep -rniE 'chapters? [0-9]+|part (one|two|three|four|five)|appendix [A-G]' manuscript` and fix every hit.
+3. `grep -rniE 'chapters? [0-9]+|part (one|two|three|four|five)|appendix [A-F]' manuscript` and fix every hit.
 4. Update `notes/outline.md`.
 
 Restructuring is a single-agent task. Do not run it in parallel with other work.
 
 ## House style
 
-Taken from the existing text. Match it.
+Taken from Book 1. Match it.
 
-- British spelling (organise, behaviour, programme, recognise). Exception: proper names and cited titles keep their original spelling.
+- British spelling (organise, behaviour, programme, recognise). Exception: proper names and cited titles keep their original spelling. Avoid the US spelling "program" even for software (use "tool", "model", "application", "software" or "programme" so `scripts/check.sh` stays clean).
 - No em dashes or en dashes. Use commas, full stops or "to" for ranges ("pp.84 to 92", "4 to 5").
-- First person, plain, direct. The author is a former business manager turned FE business teacher. Short declarative sentences, concrete examples from his classroom, no jargon without a plain gloss.
-- Numbers: words for small numbers and durations in prose ("eighteen hours", "ten minutes", "seventy per cent"), digits in tables, chapter numbers and citations. "per cent", not "%", in prose.
-- Lowercase for the model's name in prose: "the initiative initiative". Title case only in the book title.
-- Lowercase "part one", "chapter 7", "appendix B" in running text.
+- First person, plain, direct. The author is a former tech founder and commercial manager turned FE business teacher. Short declarative sentences, concrete examples from his classroom and working life, no AI hype and no jargon without a plain gloss.
+- Numbers: words for small numbers and durations in prose ("ten minutes", "two minutes", "fifteen questions"), digits in tables, chapter numbers and citations. "per cent", not "%", in prose.
+- Lowercase for Book 1's model name in prose: "the initiative initiative". Title case only in book titles. Named tools and rules in this book (Thinking Test; Check-In Viva; Teacher Verification Rule; Hallucination Test; Junior Competence Paradox) keep the capitals in `notes/canon.md`.
+- Lowercase "part one", "chapter 5", "appendix B" in running text.
 - Headings: sentence case.
-- Citations: Harvard author-date in text, "(EEF, 2018)", "(Lombardo and Eichinger, 1996)". Every citation needs an entry in `manuscript/references.md`, kept alphabetical, in the same format as the existing entries. Do not invent sources. If you cannot verify a source, flag it rather than citing it.
-- Be honest about evidence. The book separates measured from projected results and says what the pilot does not show. Keep that. Do not overstate findings.
-- Each chapter closes on a short, pointed final paragraph that returns to the central line: stop doing the learning for students.
+- Citations: Harvard author-date in text, "(EEF, 2018)", "(JCQ, 2024)". Every citation needs an entry in `manuscript/references.md`, kept alphabetical, in the same format as the existing entries. Do not invent sources or dates. If you cannot verify a source, flag it in `notes/canon.md` and `README.md` rather than citing it.
+- Be honest about evidence. Separate durable cognitive science from early AI trials, projections and unproven claims. Never fabricate classroom trial data or vendor results.
+- Keep tool examples durable. Refer to categories ("large language models", "chatbots", "AI tools") for principles, and name specific commercial products sparingly so the book does not date within a year.
+- Each chapter closes on a short, pointed final paragraph that returns to the central line: stop letting AI do the thinking.
 
 ## Markdown conventions
 
