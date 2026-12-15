@@ -1,19 +1,96 @@
 ## Chapter 13. What the college must provide
 
-> **Brief. Draft over it and delete it when the chapter is written.**
->
-> Evidence references: "CD" is `notes/author-ai-evidence-claude-and-drive.md` (section numbers, or eight-character chat references from its section 6); "GL" is `notes/author-ai-evidence-log.md`. Old drafted text to reuse is in `notes/salvage/`. Follow `notes/drafting-prompt.md`.
->
-> - If AI is going to cut admin, the institution has to provide the tool, the rules and the time, rather than leaving teachers to pay and improvise.
->
-> - Evidence: no college AI policy found (CD 5); personal subscriptions and hosting (CD 3.1, GL G6 to G9, `489e5d20`); the 2024 workshop advice (GL G3); leadership paperwork drafted with AI (`951c9d00`, `f24ab81e`).
->
-> - Salvage: `notes/salvage/old-ch09-what-institutions-must-own.md`, `old-appendix-e-college-ai-policy-and-vendor-audit.md`.
->
-> **Section plan (about 2,000 words)**
->
-> 1. **A teacher paying his own way** (400). What that looks like and what it hides.
-> 2. **An approved tool** (400). Data-safe, paid for, with student data rules.
-> 3. **One page of rules** (400). Appendix D.
-> 4. **Time to build and check** (400). Protected time; retire old tasks.
-> 5. **Buying carefully and measuring honestly** (400). Vendor screen; no adoption targets. Close.
+### A teacher paying his own way
+
+From a classroom teacher's desk, a college without an AI position looks absent. Across every file, email and teaching folder I can reach from my first three years in further education, zero college AI policies and zero departmental AI guidance documents ever landed on my desk. If a policy sat inside a governance folder on the intranet, it never reached my daily work closely enough to shape a lesson, an assignment or a single email home.
+
+What did reach staff was informal encouragement with zero guardrails. On 5 July 2024, shared notes from a Tech Teacher Encounters workshop at Bexhill 6th Form recorded an industry session on AI in the workplace followed by suggested actions for teachers: incorporate AI within the classroom, use Copilot or ChatGPT to create briefs, critically analyse AI-generated content, use AI to create and tweak teaching resources, and ask students how they can use AI for their benefit. That was a reasonable afternoon of professional development. As an operational plan for a college, it left every hard question untouched. Nobody stated which tools were approved, where college data could go, who paid for licences, or how staff should handle student misuse.
+
+In that vacuum, I did what stretched managers do in every organisation I have worked in over twenty years. I fixed my own bottlenecks on my own debit card. Across 2024 to 2026, my personal inbox holds receipts and account records for paid subscriptions and credits across multiple tools: ChatGPT Plus started in April 2024, cancelled and restarted several times, and active again in late 2026; Speechify Premium on an annual plan in November 2026; ElevenLabs Starter in November 2026; and Anthropic API credits in December 2026, alongside the personal Claude account behind the 190 school chats documented in chapter 2 and free accounts such as Grammarly and ZeroGPT.
+
+The same pattern reached software hosting. In March 2026, I opened a chat with a plain line: "I'm a teacher & need to build simple things I can deploy in places like render.com". By December 2026, I was emailing my head of section to ask for a modest college budget to host student trading simulation applications that were already running. While drafting that email, the AI itself flagged the obvious governance problem: student activity was sitting on a teacher's personal hosting account.
+
+Look squarely at the contrast between a college providing nothing and a college keeping its end of the bargain. Institutional silence never keeps AI out of a building. It pushes everyday admin into shadow IT, private debit cards and unequal access, where teachers with spare cash and technical confidence subsidise college curriculum work while colleagues carry the full manual load. It leaves staff inventing contradictory rules on a Sunday night, as I did with the detector threshold in chapter 12. A college keeping its end removes that improvisation. It provides four plain things: a funded, data-safe tool with sanctioned hosting; one page of clear rules; protected departmental time paired with retiring obsolete admin; and disciplined procurement measured on real workload rather than vanity dashboards.
+
+### An approved tool
+
+The first thing a college must provide is a paid, approved, UK-GDPR-compliant AI workspace for every member of staff.
+
+Telling teachers to keep student personal details out of consumer chatbots, as Department for Education guidance requires (DfE, 2025a; DfE, 2026b), breaks down the moment a college fails to supply a compliant alternative. Give a busy teacher forty emails to answer, a course review due on Friday, and no college-funded tool, and they will open whichever free browser tab sits in front of them. Rules hold when the safe path is also the easiest path sitting on every staff desktop before term starts.
+
+An approved college tool has clear minimum requirements agreed jointly by senior leaders, IT and the Data Protection Officer before September. The college holds the commercial or education licence directly and pays the bill. A written data processing agreement sits in place with contractual confirmation that college inputs are never used to train external models. The platform meets current Department for Education data protection and product safety expectations (DfE, 2026b; DfE, 2026c) and aligns with Information Commissioner's Office guidance on AI and data protection (ICO, 2023). Where staff build small classroom utilities, calculators or trading simulations, college IT provides a sanctioned place to host them so student activity never touches a teacher's personal account.
+
+Governance has to cover leadership and quality paperwork as well as classroom admin. Over one term in 2026, my record shows four pieces of management paperwork drafted with AI, and each illustrates what happens when fluent machine prose moves upwards without institutional standards. In May 2026, I drafted a senior leadership presentation proposing a move from BTEC to the T-Level, paired with a student-facing summary. The tool delivered slick corporate phrasing such as "designed to open doors, not narrow them", which I stripped out in favour of plain English because polished wording makes a provisional proposal sound settled before anyone tests staffing or progression risks.
+
+In July 2026, a 200-word Self-Assessment Report response on T-Level teaching strategies and outcomes blended researched national benchmarks with outcome figures I told the tool were estimated from previous cohorts, leaving exact grade counts as placeholders. Under end-of-year pressure, estimated figures wrapped in tidy prose harden into official college claims if a manager skips the source table. In June 2026, while drafting my appraisal form from my own phrasing, the chat summary records that I had to flag that another AI tool had suggested a fabricated employer encounter. In October and December 2026, AI-drafted meeting minutes filled blank sections from my rough notes with plausible assumptions listed at the bottom to check. Miss that list on a busy afternoon, and invented decisions enter the college record.
+
+Approved tools and the Teacher Verification Rule apply to every desk in the building, from the classroom to the senior leadership table.
+
+### One page of rules
+
+Once the college provides an approved tool, staff need clear boundaries they can remember on a Thursday afternoon. Colleges need one side of A4 in plain English, signed off by leadership and reviewed each summer before induction, like the template in appendix D. A forty-page legal document buried on SharePoint changes nobody's behaviour.
+
+Sector inspection evidence points the same way. In its June 2025 review of early adopters across schools and further education colleges, Ofsted found that providers managing AI well reviewed their policies regularly as tools shifted and folded AI expectations into existing safeguarding, data protection and acceptable-use policies (Ofsted, 2025). Teachers already work inside safeguarding, data protection and malpractice frameworks. Connecting AI rules to those existing duties keeps them usable.
+
+That single page needs four plain blocks, short enough to pin beside a staff-room printer:
+
+- **The core boundary.** AI cuts routine administration and repetitive preparation. Teachers keep every judgement about what a student needs, what a piece of work is worth, and how to handle difficult conversations with learners and families.
+- **Staff rules and approved tools.** Name the exact college-funded tools approved for staff use. State the Teacher Verification Rule plainly: verify every fact, figure, date and specification reference against a primary source before output leaves your desk. Confirm in writing that no teacher is forced to use AI and nobody is appraised on AI usage.
+- **Student data red lines.** Prohibit pasting student personal data, contact details, SEND records, safeguarding notes or unanonymised student work into unapproved consumer tools (DfE, 2025a; DfE, 2026a; DfE, 2026b; DfE, 2026c; ICO, 2023). State clearly what stays off external servers altogether.
+- **Student rules and authentication.** Set out where learners may use AI in research or preparation, distribute mandatory candidate guidance and require honest referencing under JCQ rules (JCQ, 2025a; JCQ, 2025b), and ban using AI detector scores alone to accuse students, issue sanctions or impose resubmission thresholds.
+
+Think back to my November 2026 email in chapter 12, where I treated a seventy-five per cent Turnitin score as true internally and set a thirty per cent ceiling. When a college publishes one clear page of rules before September, no teacher has to improvise a threshold at the end of a long week, and no student faces an arbitrary percentage rule.
+
+### Time to build, train and subtract
+
+A tool licence and a one-page policy still fail if a college expects teachers to learn, build and verify everything in their own evenings.
+
+Between May and July 2026, I built complete T-Level core and BTEC resource suites using AI: schemes of work, slide decks, directed study sheets, handouts and eighty-nine recap quizzes. Almost all of that happened in my own time, on my own paid subscriptions, including overnight batches I promised to check the next morning.
+
+From the outside, that private effort looks like free productivity. Underneath, it hides three institutional costs. First, it hides the checking bill described in chapter 10, which landed once term started and errors surfaced in live decks, mark books and papers. Second, it hides personal subscription bills subsidising college curriculum work. Third, it creates single-person dependency instead of shared departmental review. A college should never rely on individual teachers burning evenings and weekends to keep basic course administration upright.
+
+Useful staff training skips the ninety-minute September whole-college keynote where an external speaker demonstrates flashy prompts on a big screen while tired staff watch passively and change nothing on Monday morning. Give each subject team two protected hours inside the working week, run around real files from their own courses:
+
+1. **First fifteen minutes: choose one live bottleneck.** The department picks one recurring admin job from the current half-term, such as auditing directed study sheets against lesson decks, checking mark-book formulas or reformatting schemes of work, and runs chapter 3's three questions over it.
+2. **Next forty-five minutes: build live in pairs.** Working inside the college-approved workspace with real anonymised files from one unit, pairs draft or audit the actual task rather than invented demo prompts.
+3. **Next thirty minutes: check side by side.** Every pair audits its output against the live awarding-body specification PDF, the college diary or dummy spreadsheet scores using the appendix B checklist. Doing this together lets the whole team see first-hand both the plausible errors the machine invents and the silent human bugs it catches.
+4. **Next twenty minutes: agree team rules and filing.** The department settles its standing prompts, confirms where verified files live in the shared drive so nothing vanishes into chat history, and marks which tasks stay manual for trainees or staff teaching a new unit (chapter 10).
+5. **Final ten minutes: retire one chore in writing.** Before leaving the room, the head of section records at least one outdated administrative task being dropped in exchange.
+
+That final ten minutes matters as much as the rest of the session. Research by Gabrielle Adams and colleagues shows that people systematically overlook subtractive changes, adding new rules and processes even when removing an old one solves the problem better (Adams et al., 2021; Klotz, 2021). Colleges fall into this habit constantly. Introduce AI checking checklists, updated student declarations and two-minute Check-In Vivas while leaving legacy paperwork untouched, and total workload climbs. Telling staff informally to "drop what you do not need" never works in further education, because middle managers still ask for legacy spreadsheets the week before a quality review.
+
+Senior leaders must formally retire outdated admin in writing whenever an AI workflow or checking step arrives: cut duplicate RAG trackers, unread weekly narrative boxes, redundant assignment cover sheets, or attendance notes entered into two systems. Education Endowment Foundation implementation guidance reinforces the point: lasting improvement requires protecting staff capacity and clearing competing demands instead of layering new habits onto an already full week (EEF, 2019). Add a check, retire a chore.
+
+### Buying carefully
+
+The moment a college announces an AI plan, sales emails fill leadership inboxes. Every platform promises ten hours a week back and effortless compliance. After twenty years running a small software business and managing commercial teams, I know how a five-minute software demo works. Sales teams show you the cleanest five minutes of a product; colleges live with the other eleven months.
+
+Before spending public money on any AI platform, leaders should run the **five-question vendor screen**, set out as a scoring table in appendix D. Each question scores from 0 (fail) to 2 (verified pass). A college requires at least 8 of 10 before piloting, and a 0 on question 2 rejects the tool on the spot. The table below shows what red-flag sales answers look like beside the written answers worth accepting.
+
+| Question | Red-flag vendor answer | Acceptable written answer |
+|---|---|---|
+| 1. Problem solved | Vague promises of AI readiness, personalised workflows or ten hours saved a week with zero named FE tasks | Names one specific admin bottleneck, such as calendar conversion, SOW auditing or template drafting, demonstrated on real college files |
+| 2. Data and UK GDPR | Click-wrap consumer terms, assurances that privacy is taken seriously, or clauses using anonymised inputs to improve models | Signed UK-GDPR data processing agreement, contractual zero training on college data, and documented alignment with DfE and ICO standards (DfE, 2026b; DfE, 2026c; ICO, 2023) |
+| 3. Evidence | Vendor testimonials, internal user polls or self-reported time-saved estimates from early fans | Independent evaluations showing bounded workload gains and quality limits, such as Education Endowment Foundation trials (EEF, 2024; EEF, 2026) |
+| 4. Workload removed | Claims the platform sits alongside every existing system, adding another login, dashboard and training burden | Names the legacy licence, tracker or manual admin step retired on rollout and counts checking time inside its workload claim |
+| 5. Exit cost | Multi-year lock-in, automatic renewal clauses or resources trapped in a proprietary format | Clean bulk export of all college files in open formats such as Word, CSV or Excel, paired with a twelve-month break clause |
+
+No plain written answers, no contract. Even when a platform clears 8 of 10 on paper, never buy a whole-college licence off a demonstration. Run a bounded six-week pilot with one willing department using the appendix C weekly time log to check whether net admin hours actually fall after checking and fixing. Test the vendor's bulk export on real departmental files before the pilot ends so you know college resources leave cleanly in Word, CSV or Excel. Decline any "free pilot" that quietly places staff or student inputs under consumer terms while the contract waits for sign-off.
+
+### Answering scrutiny without Goodhart's law
+
+Once a college has an approved tool, one page of rules and protected departmental time, senior leaders still face legitimate scrutiny from three directions: Ofsted, the Data Protection Officer and safeguarding lead, and governors. Leaders get into trouble when they try to satisfy those three groups with adoption targets.
+
+Start with **Ofsted**. In its June 2025 early-adopter review, Ofsted looked for clear strategic intent, policies reviewed regularly as tools change, integration with existing safeguarding, data protection and acceptable-use frameworks, and staff training that protects curriculum quality (Ofsted, 2025). Inspectors are never asking for a quota of chatbot lessons. A principal or curriculum director answers Ofsted cleanly with three concrete artefacts: the one-page policy showing its summer review date, records of live departmental checking sessions, and evidence that staff admin load is falling without weakening subject quality.
+
+Next comes **the Data Protection Officer and safeguarding lead**. Bring them into tool selection before a pilot starts, rather than handing them a shadow-IT mess after thirty staff have opened personal accounts. Put four documents on their desk: the signed data processing agreement with its zero-training clause, a completed Data Protection Impact Assessment aligned with Department for Education and ICO expectations (DfE, 2025a; DfE, 2026b; DfE, 2026c; ICO, 2023), college-hosted arrangements for any staff-built classroom apps, and staff guidance folded into *Keeping Children Safe in Education* filtering, monitoring and safeguarding duties (DfE, 2026a).
+
+Finally come **governors**. Governors hold two sharp duties: checking value for public money and checking institutional risk. Give them scored five-question vendor screens, twelve-month break clauses, the written list of retired legacy admin chores, and honest workload tracking rather than glossy vendor adoption slides.
+
+Every one of those conversations breaks down the moment a college falls into Marilyn Strathern's warning on Goodhart's law: when a measure becomes a target, it ceases to be a good measure (Strathern, 1997).
+
+Measuring AI adoption itself corrupts staff behaviour within a fortnight. Track weekly staff logins, publish league tables of prompts per department, or add an "effective use of AI" box to lesson observation forms, and you manufacture performative admin overnight. Busy teachers paste an old slide deck into a chatbot on Tuesday morning just to turn a management dashboard green. Middle managers chase usage percentages to look innovative at senior leadership meetings. Meanwhile, a strong teacher delivering sharp lessons with clean existing resources gets flagged as resistant for refusing to run a machine over work that needs no fixing. Education Endowment Foundation implementation guidance makes the same point plainly: lasting improvement depends on active ingredients and real outcomes, never on counting surface activity (EEF, 2019).
+
+Measure the only outcome that justifies spending public money on AI for staff: net teacher hours spent on administration, including every minute taken to check and fix each machine draft. Chapter 14 and appendix C set out a light weekly time log for measuring that honestly, kept strictly outside appraisal.
+
+A college that leaves teachers to buy their own licences, guess their own rules and check outputs at midnight is passing institutional risk straight onto classroom staff. Provide a data-safe tool and sanctioned hosting, publish one page of clear rules, protect departmental time to train while formally retiring old chores, screen every vendor in writing, and answer scrutiny with real governance instead of vanity metrics. Do that, and teachers can finally do what this book asks. Give the machine the admin. Keep the teaching.

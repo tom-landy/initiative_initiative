@@ -1,20 +1,95 @@
 ## Chapter 9. Prep that behaves like admin
 
-> **Brief. Draft over it and delete it when the chapter is written.**
->
-> Evidence references: "CD" is `notes/author-ai-evidence-claude-and-drive.md` (section numbers, or eight-character chat references from its section 6); "GL" is `notes/author-ai-evidence-log.md`. Old drafted text to reuse is in `notes/salvage/`. Follow `notes/drafting-prompt.md`.
->
-> - Resource production that is repetitive enough to count as admin: directed study sheets, recap quizzes, cover work, reformatting, mock papers and mark schemes. Where the line with teaching runs inside prep.
->
-> - Evidence: CD 3.12 (89 recap quizzes from existing content), `bd92e11e` (directed study modernised), `deb9ec54`, `ca3ef06c` (DS checked against lessons), `83ffdb5c` (cover work), `1d8091a9`, `6e20dbbc` (mock papers and errors found), `894d42c6`, `732da4f0`, `90c0a0ad` (whole-course builds; the overnight prompt), `a001e6d0` (heavy-job rule), `9dc14cb7`, `15d86632` (where he cut or rejected).
->
-> - Salvage: `notes/salvage/old-ch05-what-the-teacher-does.md` (draft and the hard cases), `old-ch11-the-first-term-with-ai.md` (problems found after teaching started).
->
-> **Section plan (about 2,600 words)**
->
-> 1. **Which prep is admin** (400). Reformatting, recap, cover, updating dates and figures: yes. Deciding what to teach and in what order: no.
-> 2. **Eighty-nine quizzes** (400). The case that worked and why: locked to existing content.
-> 3. **Checking sheets against lessons** (400). Mismatches found both ways.
-> 4. **Papers and mark schemes** (450). Errors caught before and after sitting.
-> 5. **The overnight build** (550). What batch generation did to checking; problems found in the autumn.
-> 6. **A working method** (400). Small batches, existing content only, check before the next batch. Close.
+### Which prep is admin
+
+Across the 190 school chats I logged in one AI tool between June 2025 and mid-December 2026, 103 were for students. The biggest share of those was resource preparation: slide decks, directed study sheets, workbooks, recap quizzes, cover packs, mock papers and mark schemes. Alongside that chat log sit parallel prep files in my Google Drive and ChatGPT Library from the same stretch.
+
+Lesson preparation is where teachers get most nervous about handing work to a machine, and they are right to be wary. Preparation is supposed to be the craft of teaching. Hand all of it to a language model and you stop thinking about the room in front of you. Keep all of it by hand and you spend Sunday afternoon reformatting Word boxes, updating statutory pay rates and typing ten recall questions from a handout you already wrote last year.
+
+The way through is the same split from chapter 3. Ask the three questions before you open a chat window. What judgement is in this task? Who is harmed if it is wrong? Can I check it faster than I could do it?
+
+A surprising amount of lesson preparation contains almost zero teaching judgement. It behaves like admin. Reformatting an old directed study sheet into the current layout behaves like admin. Turning a finished handout into ten recall questions behaves like admin. Checking whether a worksheet matches the slides you actually taught behaves like admin. Updating stale dates, tax thresholds and minimum wage figures behaves like admin. Assembling a cover booklet from an existing assignment template so a class has structured work while you are out behaves like admin.
+
+Other parts of preparation are teaching and must stay with you. Deciding what to teach and in what order is teaching. Deciding what a specific group needs next after a shaky lesson is teaching. Setting the pitch of a task so it stretches a class without burying them is teaching. Writing the explanation you are going to stand up and deliver in your own voice is teaching.
+
+My own record shows that boundary clearly because every time the machine stepped over it, I pushed back. When it expanded fourteen T-Level Element 2 decks with extra slides that broke the lesson chain, I cut those additions back to two per deck. When it drafted two versions of a BTEC Unit 1 Learning Aims C and D writing frame, I rejected both bluntly ("I hate this", "you're really not getting it") until the third version worked from my own template and slide wording. When it designed an enterprise challenge I did not recognise as my style, I killed the first draft ("Ok generally I hate this"). I cut long and screen-based tasks out of Element 1 lessons, stripped tick-box options out of a simplified Unit 1 writing frame because they felt patronising to the student, removed MoSCoW prioritisation from a T-Level revision booklet because we do not teach it on the course, and insisted on calling examples "sample answers" rather than "model answers" on Unit 2 exam slides so the wording matched what I say in class.
+
+Where the job genuinely behaved like admin, the handover was cleaner. Modernising four BTEC Unit 3 directed study sheets while keeping my own content worked because the instruction stayed narrow: tidy the layout, preserve the facts, and keep the rule that students make handwritten notes and handwritten questions and answers and upload a photo. Building two cover-work booklets in October 2026, one on resistance to change for T-Level and one on functional areas for BTEC Unit 1, worked because I anchored the BTEC pack to the Unit 1 Assignment 1 template. The tool even flagged plainly that the functional-areas booklet only fed part of section 4 and added a banner so nobody mistook it for the full task.
+
+The data risk in preparation is lower than in emails, mark books or references, because generic teaching resources carry no student names. The exception is adaptation for an individual learner. When I asked for an easier version of a Unit 1 Learning Aim E writing frame for a student with learning differences, with the explicit rule not to answer the task for them, the safe habit is strict: never paste a student's name, diagnosis or support plan into a consumer AI tool. Describe the reading barrier and nothing else.
+
+### Eighty-nine quizzes
+
+The cleanest prep win in my entire record happened in July 2026. I needed short completion checks for every directed study sheet across all seven core elements of the T-Level in Management and Administration. Writing eighty-nine separate recall quizzes and matching teacher keys by hand is the sort of mechanical grind that never reaches the top of a Friday list.
+
+Instead, I had the tool write a Node.js script to generate 89 ten-question recall quizzes in Word format, each with a teacher answer key printed on the reverse: twelve for Element 1, fourteen for Element 2, twelve for Element 3, fourteen for Element 4, ten for Element 5, twenty-two for Element 6 and five for Element 7.
+
+That batch worked for four plain reasons, and all four are about restraint rather than clever prompting.
+
+First, every quiz was locked strictly to the text of its own directed study sheet. The tool was not asked to teach the topic, invent examples or pull facts from memory. If a fact was not on the sheet, it could not appear in the quiz.
+
+Second, I set blunt formatting rules before the script ran: ten short questions per sheet, reverse-side answer key, and no em dashes. Setting the shape once stopped fifty rounds of tidying afterwards.
+
+Third, every batch was rendered to PDF so I could inspect the layout before moving on. Page breaks, clipped tables and runaway question numbers show up on a PDF in seconds. They stay hidden inside raw text.
+
+Fourth, the process stayed selective. Revision sheets and exam-technique sheets that did not suit a ten-question factual recall quiz were flagged for me to drop rather than forced through the template.
+
+I want to be honest about what my record does not prove here. I kept no timings for how long the script, the PDF checks and the drops took compared with writing 89 quizzes by hand, and I have no logged classroom scores showing how students performed on them. [AUTHOR: confirm which of the 89 recap quizzes ran live in autumn 2026 and roughly how long checking a batch took.] What the record does show is the structure of prep that behaves like admin: fixed source text, fixed output format, zero curriculum judgement handed over.
+
+Compare that with a smaller moment two months earlier in May 2026. On a BTEC Unit 3 directed study sheet about payment methods, I found myself asking the AI for the answer to a Buy Now Pay Later question that it had written into the sheet earlier ("you gave me this - whats the answer?"). I had to check twice whether the answer was even on the sheet before asking for wider explanation. The moment you let a machine invent questions from outside your finished material, prep stops behaving like admin and starts creating traps for your own lessons.
+
+### Checking sheets against lessons
+
+Every experienced FE teacher knows how course folders decay. You tweak a slide deck in November, swap an example in February, inherit a colleague's worksheet in April, and by the next academic year your directed study sheets and your lesson decks no longer agree. Reading ten handouts side by side against ten slide decks to spot every drift is pure clerical checking. It is also the job you skip when marking piles up.
+
+In June 2026, I ran a quality-assurance check across ten T-Level Element 1 directed study sheets against their matching lesson decks. The machine did not write a new curriculum. It compared two sets of my own files and returned a list of mismatches. It caught forward references where a sheet asked students about content they had not reached yet. More awkwardly, it caught factual errors sitting inside my own teaching packs: a wrong partnership size limit, a tax attributed to the wrong Act, and stale GDP and tax figures. It then traced that same tax error back into one of the slide decks.
+
+A month earlier, the same check ran on BTEC Unit 3 borrowing materials. Comparing the borrowing directed study sheet against the lesson deck exposed mismatches between the two, so I rebuilt the sheet to match only what the deck actually taught. The reverse check happened the same week on Unit 3 payment methods: the directed study sheet referenced methods the lesson had not covered, so we built supplementary slides to close the gap. In October, checking my T-Level Element 6 managing-change revision sheet against twenty practice questions showed fourteen questions covered, five partly covered and one clean gap, which went straight back into the Word file. Across Element 2, the same habit flagged outdated minimum wage figures in a directed study sheet and an off-specification learning-styles slide that did not belong on the course.
+
+That kind of cross-checking is where AI earns its keep inside preparation. You still decide what stays in the specification and how you teach it. The machine does the dull comparison across twenty files without losing concentration at file twelve.
+
+Even here, though, my own voice had to win before anything reached students. Large language models leave a recognisable gloss on teaching slides: clipped fragments, arrows, em dashes and cheerful filler that sounds nothing like a British sixth-form teacher. On a sixty-slide BTEC Unit 3 exam deck built around my Shoreline Coffee Co case in December 2026, I had to ask explicitly to rewrite text that read as AI-generated, cutting out em dashes, arrows and fragments, and I removed the exam-technique slides altogether. The same day, preparing a Sandpiper Bay hotel deck with speaker notes I was going to present aloud, I ran a deliberate pass to remove language that was clearly AI. When inserting one named teaching strategy per lesson into a hundred T-Level lessons and thirty-six weeks of BTEC Level 2 schemes of work in October, I banned college-rule examples and asked for plain, human-readable wording.
+
+If a slide deck sounds like a chatbot wrote it, students hear the seam the second you read it out. Strip the synthetic gloss before you step in front of the board.
+
+### Papers and mark schemes
+
+Mock papers and mark schemes sit directly on the border between admin and teaching. Choosing which topics to sample, judging the right level of difficulty and deciding what counts as a strong evaluation are teaching judgements. Checking question numbering, verifying mark totals, matching questions to specification lines, formatting printable layouts and drafting an initial mark scheme from an existing paper behave like admin. The difference from a routine worksheet is simple: a mistake on a mock paper lands on thirty desks in silence under exam conditions.
+
+In November 2026, two separate checks on my own T-Level papers paid for themselves before a single student sat down. On 3 November, while drafting an assessment-week email to students, the tool read the actual papers to pull exact mark breakdowns and spotted that my Element 1 paper contained Element 2 content. Nine days later, on 12 November, asking it to build a mark scheme for my Year 1 Core Practice Paper 1 uncovered three errors in my own paper that had to be fixed before Monday morning: a flawed business-size answer, an unclear royalty basis, and a question that never stated how many points were required, alongside content from outside the stated elements. A month earlier, building a four-slide core-knowledge deck for a BTEC Unit 1 revision paper had similarly flagged a numbering typo and a mark-to-question mismatch sitting in the paper.
+
+Left to draft exam material on its own, however, the machine introduced errors just as smoothly. Pulling together a three-hour, forty-nine-slide Element 6 revision lesson in mid-November from sixteen of my decks and the real exam paper, I caught a newly added question referring back to an earlier question my students had never seen. Earlier in June, checking a BTEC Unit 3 holiday budgeting model answer, I caught a missing train cost and then caught the tool overcorrecting when I challenged it. When I asked for a one-hour Unit 3 mock and separate mark scheme in May, the twelve-mark questions only reached the right standard once I shared an actual handout as the benchmark and had them rebuilt with proper data tables. In October, generating a Unit 1 revision exam from six of my decks meant cutting eighteen questions down to fourteen and widening the mark scheme so it accepted the exact terminology my slides taught rather than textbook phrasing students had not used.
+
+The rule for papers and mark schemes is blunt. Use the machine to audit your own paper against the specification, verify mark totals and draft a first-pass mark scheme from your slides. Never hand out a question, calculation or mark scheme you have not worked through yourself line by line. And keep the data boundary clean: blank papers and mark schemes hold no personal data, so never attach student scripts or marked responses to the same consumer chat when checking a paper.
+
+### The overnight build
+
+If the 89 recap quizzes show prep-as-admin done right, my summer build of 2026 shows what happens when you scale it past the point where a human can check it.
+
+Between May and July 2026, I used AI to build whole courses at speed: schemes of work, slide decks, directed study sheets, handouts and recap quizzes across all seven elements of the T-Level core, plus rebuilt suites for BTEC National Business Units 1, 2, 3 and 8. In June, building fourteen Element 4 finance decks totalling 206 slides alongside a directed study workbook, the chat summary records me saying that waiting for my input between lessons was a waste of time. A few days later came forty rebuilt decks for Elements 5, 6 and 7. Then, twice, on 26 June for Element 1 and again on 1 July for Elements 3 and 7, I typed the prompt that captures the exact trap of batch preparation: "Do not wait for my approval, please just create the work & I will check it all in the morning."
+
+I meant it when I typed it. September was approaching, I was still teaching a live timetable, and watching twelve twenty-slide decks, twelve directed study sheets and twelve handouts appear overnight for Element 3 alone, with Element 7 right behind it, felt like buying myself a calm autumn term.
+
+It did the opposite. Nobody teaching a full timetable sits down at eight o'clock in the morning and reads thirty-six fresh files line by line. You skim. You spot a broken heading, nod at the neat tables, drop the folder into your drive and move on to period one. Batch generation turns a teacher from an author into an overwhelmed proofreader, and overwhelmed proofreaders miss things.
+
+The bill arrived across October and November, when November hit 38 school chats, my busiest month of the year. I was fixing the Element 1 and Year 1 Core practice papers days before assessment week, cutting unseen question references out of revision decks, stripping AI language out of slides I had to present aloud, and dealing with a quieter drain I had not planned for: losing generated files.
+
+Three times in October and November, I had to hunt back through chats for teaching materials the tool had already built and I could no longer locate: a blank BTEC Unit 8 recruitment workbook made inside a project chat, a set of NorthBay change-management case studies on Kübler-Ross, ADKAR and 7S built a week earlier, and a twenty-question, 72-mark Element 6 practice paper and mark scheme built roughly six weeks earlier that could not be retrieved at all. Fast drafting without filing discipline simply invents a new kind of admin drag.
+
+The same verification gap sits in my parallel files outside Claude. In Google Drive sits an AI-generated scheme of work spreadsheet for T-Level Core Elements E3, E6 and E7, still saved under its literal prompt fragment (`can you give me a SOW for the missing elements in...`), full of timed exam tasks, colour-coded self-assessment and RAG trackers, with no edit history showing whether it was ever checked and taught live. In my ChatGPT Library from early December 2026 sit a Sports Direct organisation chart image and a Sandpiper Bay revised text file and hotel illustration. A separate chat built a Sandpiper Bay teaching deck three days later, yet I have no record proving the organisation chart is factually accurate, whether it ever reached a class, or whether the earlier Sandpiper Bay files were checked line by line. The same is true of seven surviving NotebookLM audio episodes from December 2024 and quiz answers probably drafted from their transcript: the only view record on Drive is my own from March 2025, with no proof students ever used them. [AUTHOR: confirm whether the E3, E6 and E7 scheme of work spreadsheet and the Sports Direct organisation chart were verified and used in class, and note which summer decks needed the heaviest autumn repairs.]
+
+Back in April 2026, while building print materials for a hundred-student Unit 2 workshop, I had already invented the rule I broke in June: a quick, medium and heavy rating so the tool flagged large outputs before building them. I set that rule initially over usage limits, and later told it not to update my files for the same reason. In hindsight, it is an even better rule for teacher sanity. A heavy output always brings a heavy checking bill. Generating a whole course in July felt like saving time; debugging it in November while teaching a full timetable was borrowing workload at interest.
+
+### A working method
+
+By autumn 2026, the rules that survived contact with real classes were short and dull. They match the prep card in appendix A, and they come straight from the mistakes above:
+
+1. **Run the three questions from chapter 3 first.** If the job is reformatting, updating figures, cross-checking sheets against decks, drafting recall questions from finished text, or assembling cover work from an existing template, hand it over. If the job is deciding curriculum order or what a specific class needs next, keep it.
+2. **Strip out personal data before prompting.** Generic prep needs none. For a reading-level or access adaptation, remove the student's name, diagnosis and support plan, and describe only the reading barrier.
+3. **Lock the prompt to existing, checked material.** Attach one finished directed study sheet, one verified deck, or one official specification extract. Set your standing rules upfront: agree the structure before building any file, flag medium or heavy outputs before starting, never edit master decks (output new slides or sheets as separate files so you merge only what passes inspection), use plain British English, and ban em dashes and AI filler.
+4. **Build in small batches, never overnight.** Generate one quiz batch, one sheet audit, or one deck at a time. Check it before asking for the next.
+5. **Check, strip the voice and file cleanly.** Verify facts, statutory rates, specification lines and layout (render to PDF for printables) using the checklist in appendix B. Rewrite anything that sounds synthetic. Move verified files straight into one named departmental folder with unit, lesson, version and date, never leaving live resources buried in chat history.
+
+Part two has worked through all six families of admin: email, mark books, calendars, paperwork, employer coordination, and the repetitive side of preparation. Every single chapter has surfaced the same hidden cost sitting behind fast output. Part three puts that cost on the table.
+
+Use the machine to reformat sheets, audit mismatches and generate recall checks from material you already trust, and keep every decision about what to teach, in what order and for whom in your own hands. Give the machine the admin. Keep the teaching.

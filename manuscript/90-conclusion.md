@@ -1,14 +1,39 @@
 ## Conclusion: Keep the teaching
 
-> **Brief. Draft over it and delete it when the chapter is written.**
->
-> Evidence references: "CD" is `notes/author-ai-evidence-claude-and-drive.md` (section numbers, or eight-character chat references from its section 6); "GL" is `notes/author-ai-evidence-log.md`. Old drafted text to reuse is in `notes/salvage/`. Follow `notes/drafting-prompt.md`.
->
-> - Return to the opening admin moment. What he would hand over again, what he would keep, what he would measure. One action each for a teacher, a course leader and a senior leader. Final line: give the machine the admin, keep the teaching.
->
-> **Section plan (about 800 words)**
->
-> 1. **Back to Tuesday evening** (250). The opening task again.
-> 2. **What goes, what stays** (250). Summary by admin family.
-> 3. **Monday** (200). Three actions.
-> 4. **Final line** (100). Give the machine the admin. Keep the teaching.
+### Back to Tuesday evening
+
+Come back to Tuesday 9 June 2026 at the desk. The last student has gone home, the teaching finished at four, and the end-of-year course review for the BTEC Business Certificate sits open in front of you. Retention figures sit in one spreadsheet, Unit 1 and Unit 2 achievement in another, value-added scores in a third, and learner breakdowns in a fourth. You hand the raw numbers to an AI tool, watch Python return tidy tables in seconds, and then watch the machine smooth away your own commentary until you type a blunt line back: "just feedback on mine, why change it?" Reading the clean paragraphs against your real register turns up three flat factual errors: wrong cohort sizes, wrong year labels, and a confident claim that nobody achieved above a Merit the year before when three students earned a Distinction.
+
+Later that same June, with the academic year closing in and whole units still waiting to be built, I felt the other pull beside that desk and typed another line into the chat: "Do not wait for my approval, please just create the work & I will check it all in the morning."
+
+Across a year of 190 school chats with one AI tool, I handed the administrative pile over in almost every shape a further education teacher meets. Sometimes the shortcut cleared genuine drudgery in minutes. Sometimes it handed back a repair job: invented career details in my introduction deck, a wrong UK minimum wage band in an employer guide, an INSET calendar shifted an hour late by a missing timezone, or a two-turn argument over whether my own Unit 8 was Unit 22. Sometimes it caught silent errors sitting unnoticed inside my spreadsheets, directed study sheets and practice papers before a student ever saw them.
+
+Nothing in this book asks you to worship the machine or ban it. It asks you to sit at that Tuesday evening desk with clear eyes, count what every handover costs once checking is paid, and keep the boundary sharp between the paperwork around the job and the job itself.
+
+### What goes, what stays
+
+Looking back across the year and all six admin families in part two, the honest balance sheet splits into three plain columns.
+
+**What I would hand over again tomorrow.** Repetitive clerical work where teaching judgement is settled and verification is faster than starting by hand. That covers first drafts of routine emails and reusable templates checked against awarding-body rules; anonymised mark book formulas, grade lookups and spreadsheet audits tested with dummy scores; calendar files, colour-coded timetables and term-date rollovers checked in a spare diary first; formatting routine minutes, invigilator sheets and course paperwork strictly from my own notes with placeholders for every gap; employer outreach drafts, placement logbooks and plain-English curriculum summaries for host offices; and repetitive preparation that behaves like admin, such as turning settled directed study sheets into recall quizzes or auditing slide decks against handouts for mismatches.
+
+**What I would keep firmly on my own desk.** Every judgement about what a real student needs. Course sequencing, lesson pitch, reading student work against awarding-body criteria, diagnostic feedback, model answers, honest references, and hard conversations with a student or parent all stay human. So does the subject knowledge required to spot off-specification drift, stale statutory rates and plausible nonsense on sight, because you can only check what you already know. Alongside those boundaries, three habits from my record stay retired for good: zero overnight whole-unit builds without small-batch checking, zero student personal data pasted into a consumer AI tool, and zero AI detector scores treated as proof or converted into percentage resubmission thresholds.
+
+**What I still have to measure.** The one gap 190 chats could not close is the clock. Volume proves activity; it proves zero hours saved. Four to six weeks on the weekly time log in appendix C, recording drafting, checking and fixing separately across each admin family, is the only honest way to separate the handovers that buy back Tuesday evenings from the ones that quietly burn them.
+
+### Monday
+
+Books end on Monday morning, when the inbox fills up again and lessons start at nine. Whatever seat you hold in a college, you do not need a committee to start cleanly. Take the playbook that matches your role.
+
+**If you are a classroom teacher, put one admin family on the clock.** Print appendix B and appendix C on Monday morning and put both beside your screen. Pick a single recurring drain from part two, such as routine parent and student emails, mark book maintenance, or weekly recap quizzes, and leave the rest of your week alone. For weeks one and two, do that family by hand and log total minutes to the nearest five minutes at the end of each day. For weeks three to six, hand the same jobs to an approved tool using the matching prompt card in appendix A. Strip every student name and personal detail first, require placeholders for missing facts, run every output through appendix B, and log drafting, checking and fixing in separate columns. After week six, decide on net minutes: keep what cuts total time after checking, adjust what breaks even, and drop what leaves you fixing machine mistakes at five o'clock.
+
+**If you are a course leader or head of section, build a team checking habit.** Pick one shared administrative bottleneck for your team this term, such as scheme-of-work date updates, mark book audits, assessment-week emails or directed-study quizzes, so six teachers stop inventing six private shortcuts on Sunday nights. Protect one short team session inside the working week to test the workflow side by side against the live specification, adopting appendix B before anything reaches students, parents or employers. Watch the Junior Competence Paradox closely: never hand an early-career teacher or someone teaching a new unit an AI-built pack to verify cold. Keep a shared note of two-way errors caught across the term, and hold the appraisal firewall hard. Individual appendix C sheets stay strictly private; team reviews share only anonymised task verdicts, never individual speeds and never a line in performance management.
+
+**If you are a senior leader, own the tool, the policy and the subtraction rule.** Stop leaving staff to fund college administration on personal debit cards and consumer tabs. Provide one paid, UK-GDPR-compliant AI tool with a signed data processing agreement and zero model training on college data, alongside sanctioned hosting for small classroom tools. Publish the one-page college AI policy in appendix D before the next term opens, putting plain red lines on student personal data, the Teacher Verification Rule and a clear ban on standalone detector sanctions onto one side of A4 reviewed every summer. Run every vendor pitch through the five-question vendor screen before spending public money, rejecting any platform that fails data protection or cannot name the workload it removes. Enforce a written subtraction rule: every time you introduce an AI workflow, checking routine or authentication step, name at least one outdated form, duplicate tracker or legacy chore and retire it in writing. Refuse vanity adoption metrics such as login counts or prompt quotas, and measure only whether net staff admin hours fall.
+
+### Keep the teaching
+
+The models will keep getting faster. The first drafts will keep getting smoother, and the sales decks will keep getting louder. Left alone, college administration will also keep expanding to swallow every spare ten minutes you win back.
+
+None of that moves the boundary. Hand over the repetitive paperwork that surrounds the classroom, verify every figure, date and rule before your name goes on the page, time the real minutes honestly, and protect the energy you bring into the room at nine o'clock and three o'clock.
+
+Give the machine the admin. Keep the teaching.

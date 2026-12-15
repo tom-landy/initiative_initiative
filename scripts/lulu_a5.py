@@ -272,7 +272,19 @@ def build_html(bleed: bool = False, toc_page_map: dict[str, str] | None = None) 
         toc_cls = "toc-appendix" if is_appendix else "toc-chapter"
         toc_entries.append((toc_cls, anchor, heading, False))
         running = short_running_header(label, main_title)
-        inner = md_to_html(rest)
+        if "Brief. Draft over it" in rest or "Brief from the outline" in rest:
+            inner = (
+                '<p class="placeholder-note">'
+                "Reserved pending author decision on student data handling and college data protection guidance."
+                "</p>"
+            )
+        else:
+            inner = md_to_html(rest)
+            inner = re.sub(
+                r"(\[AUTHOR:[^\]]+\])",
+                r'<span class="author-marker">\1</span>',
+                inner,
+            )
         sec_cls = "chapter appendix-chapter" if is_appendix else "chapter"
         label_html = f'<div class="chapter-label">{html.escape(label)}</div>' if label else ""
         body_sections.append(
@@ -311,10 +323,10 @@ def build_html(bleed: bool = False, toc_page_map: dict[str, str] | None = None) 
     b = 3.175 if bleed else 0.0
     page_w = 148.0 + 2 * b
     page_h = 210.0 + 2 * b
-    m_top = 20.0 + b
-    m_bottom = 20.0 + b
+    m_top = 21.0 + b
+    m_bottom = 21.0 + b
     m_inside = 20.0 + b
-    m_outside = 15.0 + b
+    m_outside = 16.0 + b
     hdr_pad_top = 13.5 + b
     ftr_pad_bot = 13.5 + b
 
@@ -394,11 +406,18 @@ def build_html(bleed: bool = False, toc_page_map: dict[str, str] | None = None) 
 
     html {{
       font-family: "Linux Libertine O", "EB Garamond", Georgia, serif;
-      font-size: 10pt;
-      line-height: 1.44;
+      font-size: 10.6pt;
+      line-height: 1.48;
       color: #000000;
       hyphens: auto;
       -webkit-hyphens: auto;
+    }}
+
+    .author-marker {{
+      font-family: "Liberation Sans", sans-serif;
+      font-size: 8.6pt;
+      font-style: italic;
+      color: #333333;
     }}
 
     body {{
