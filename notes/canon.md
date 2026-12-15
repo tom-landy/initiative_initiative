@@ -42,9 +42,30 @@ Facts, figures and terms that appear in more than one place. If you change one, 
 - Results vs last year's cohort: Unit 3 mock average 39% to 47%; at or above target grade 44% to 56%; Unit 2 on-time submission 78% to 86%; attendance 91% both; main technique self-testing or past questions 3 of 18 at start, 9 of 18 at end.
 - Book 1 pilot explicitly noted it was too short to test students using AI to produce portfolio evidence. Do not claim Book 1 proved AI resistance.
 
+## Documented author AI evidence (`notes/author-ai-evidence-log.md`)
+
+Do not blur confidence levels or promote inferred items to confirmed facts.
+
+- **CONFIRMED (Google Workspace):**
+  - City & Guilds T-Level Management and Administration (Level 3, 8715-033) Core Employer-Set Project and Business Support Provider and Candidate Guidance (Autumn 2023 and Summer 2024): AI permitted only as a source where internet research is allowed, must be referenced, and copying or failing to reference constitutes malpractice under JCQ *Suspected Malpractice: Policies and Procedures*.
+  - Pearson BTEC Business Unit 1 Assignment 2 blank assessment records (17 May 2024), pre-filled with assessor name "Tom Landy", containing standard learner and assessor AI declarations.
+  - Bexhill 6th Form Tech Teacher Encounters Workshop notes (5 July 2024): industry "AI in the workplace" session and FE CPD actions (using Copilot/ChatGPT to create briefs, critically analysing AI-generated content, tweaking teaching resources, asking students how they use AI for their benefit).
+  - AI-generated Scheme of Work Google Sheet for T-Level Management and Administration Core Elements E3, E6 and E7 (Quality, Projects, Behaviours), saved with the literal prompt fragment `can you give me a SOW for the missing elements in...` (contains Forms Grand Quiz, timed 2/4/6-mark and 12-mark evaluate tasks, AO1/AO2/AO3 colour-coded self-assessment, RAG trackers; no visible editing log or student outcome in the retrieved sample; specific LLM unconfirmed).
+  - Personal paid AI subscriptions and credits on personal account (November to December 2026): Speechify Premium, ElevenLabs Starter, Anthropic/Claude API credits, ChatGPT Plus.
+- **CONFIRMED (GitHub repository):**
+  - AI coding agents (Claude / Claude Opus 5.5 and Antigravity) were used to import/split Book 1's Word draft (`77954a0`), scaffold `SLT_Book` (`359380e`, `1d0ab0e`), and plan/scaffold `AI_Book` (`c0f40bc`). Git history does not show whether Book 1's source Word draft or Book 2's outline docx were AI-drafted.
+- **INFERRED (not yet confirmed by author):**
+  - BTEC Business Unit 1 Learning Aim E iterative lesson plans (`Lesson Plan 2526`, `2526_a`, `2526_b`) adding structured 65-minute-break starters and plenaries: possible AI-assisted iteration, no tool or prompt recorded.
+
 ## Open items (unverified or not yet done)
 
 - Confirm working title (*The AI Initiative*) and subtitle (*Stop letting AI do the thinking*) with the author.
+- Author evidence gaps from `notes/author-ai-evidence-log.md` (college M365, VLE, AI tool histories and local machine not yet searched):
+  - Confirm whether the T-Level lesson quiz 1/3/6/12-mark model answers were AI-drafted.
+  - Confirm whether the BTEC Unit 1 worksheet wording ("do not use any version of AI, including Grammerly") is the author's or the department's.
+  - Confirm whether students used the December 2024 NotebookLM T-Level audio episodes and whether any student feedback exists.
+  - Confirm whether the `Lesson Plan 2526` to `2526_b` sequence was AI-assisted, and whether the E3/E6/E7 AI-generated SOW was edited and taught live.
+  - Clarify to what extent (if any) AI was used when drafting Book 1's original Word manuscript or Book 2's outline docx.
 - Author's classroom AI pilot / trial data (ch06 time log, ch10 trial results and what did not work, ch11 worked Hallucination Test transcript): not yet gathered. Do not invent numbers or results.
 - Employer interviews or quotes on the Junior Competence Paradox and T-Level placement AI expectations (ch12, ch13): not yet done.
 - Foreword: not yet commissioned.

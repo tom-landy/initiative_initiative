@@ -13,6 +13,6 @@
 >   4. GCSE English and maths resits: building core fluency cold before touching AI scaffolding, avoiding dependency that collapses in May and June exams.
 >   5. Practical and technical courses: live demonstration, fault diagnosis and spoken rationale.
 >
-> - Plain-English summary of current JCQ AI assessment guidance (verify latest edition before drafting): what counts as malpractice, how students must reference legitimate AI use, and what documentation teachers actually need.
+> - Plain-English summary of current JCQ AI assessment guidance (verify latest edition before drafting) grounded in the author's real awarding-body documents (`notes/author-ai-evidence-log.md`): City & Guilds T-Level Core ESP Provider and Candidate Guidance (Autumn 2023 and Summer 2024, permitting AI only where internet research is allowed and requiring clear referencing under JCQ malpractice rules) and Pearson BTEC Unit 1 Assessment Record learner and assessor AI declarations (May 2024). Note the contrast between blanket worksheet bans (pending author confirmation of the BTEC "no AI, including Grammerly" sheet origin) and workable authentication rules.
 >
 > - Close on the sticky-note line: stop letting AI do the thinking.

@@ -12,6 +12,6 @@
 >
 > - Practical design for a lean one-term classroom AI pilot (cross-referencing appendix F): one course, one unit, baseline teacher time diary, cold unseen pre- and post-checks, Check-In Viva sampling, neutral student feedback and clear continue, adjust or stop thresholds.
 >
-> - **Author input needed before drafting:** insert the author's own classroom AI trial results and a candid "what did not work" section once gathered, or frame clearly as an open pilot protocol awaiting Year 1 classroom data.
+> - **Author input needed before drafting (`notes/author-ai-evidence-log.md`):** insert the author's own classroom AI trial results and a candid "what did not work" section once gathered, alongside confirmed evidence from college M365 and AI tool histories (e.g., whether students used the December 2024 NotebookLM T-Level episodes, whether the T-Level E3/E6/E7 AI-drafted SOW improved prep or outcomes, and how the July 2024 Bexhill Tech Teacher Workshop actions translated into live lessons). Do not infer student outcomes where none are recorded.
 >
 > - Close on the sticky-note line: stop letting AI do the thinking.
