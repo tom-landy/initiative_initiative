@@ -6,9 +6,10 @@ This branch (`AI_Book`) holds the AI-in-education book only, branched from Book 
 
 ```bash
 scripts/build.sh
+scripts/build-lulu-a5.sh
 ```
 
-Output goes to `build/` (not committed).
+Output goes to `build/` (not committed). `scripts/build-lulu-a5.sh` compiles Lulu-ready A5 interior PDFs (`build/the-ai-initiative-lulu-a5.pdf` at exact 148mm x 210mm trim and `build/the-ai-initiative-lulu-a5-bleed.pdf` at 154.35mm x 216.35mm with 0.125 in bleed).
 
 ## Agents: start here, finish here
 
@@ -68,6 +69,7 @@ Status values: Brief only, In progress, First draft, Revised, Final.
 
 Newest first. One line per task: date, branch, what changed.
 
+- 2026-12-15, `AI_Book`: Added Lulu A5 print compiler (`scripts/lulu_a5.py` and `scripts/build-lulu-a5.sh`) and compiled 144-page print-ready A5 PDFs (no-bleed 148mm x 210mm and full-bleed 154.35mm x 216.35mm) with 100 per cent embedded fonts, mirrored gutter margins, single-page TOC, and headerless chapter openers.
 - 2026-12-15, `AI_Book`: Merged `ai-evidence-led-structure` (`9df1a39`), verified all 32 external academic and UK regulatory citations (Bastani et al. 2025, Liang et al. 2023, Weber-Wulff et al. 2023, JCQ 2025a/b, DfE 2025/2026a-c, Ofqual 2026a/b, Ofsted 2025, ICO 2023, EEF 2024/2026, plus cognitive science and vocational sources), pruned `manuscript/references.md` to 1-to-1 parity, and wrote the complete first draft across Introduction, Chapters 1 to 14, Conclusion, and Appendices A to F (~35,200 prose words). Passed `scripts/check.sh` and built `build/book.md`.
 - 2026-12-15, `ai-evidence-led-structure`: Added a section-by-section plan and word budget to every chapter, the introduction, conclusion and appendices, and a budget table in `notes/outline.md` (about 34,600 words total).
 - 2026-12-15, `ai-evidence-led-structure`: Added `notes/author-ai-evidence-claude-and-drive.md` (Drive, Gmail and the full Claude chat history: 190 school chats, every reference checked, public-safe) and `notes/evidence-map.md`. Rewrote every chapter brief, the introduction, conclusion and appendices C and F to open from the author's record. Swapped ch05 and ch06 (teacher before student). Updated `notes/outline.md`, `notes/canon.md` (chapter columns, Book 1 pilot warning, new confirmed evidence), a pointer in `notes/author-ai-evidence-log.md`, and open items.
