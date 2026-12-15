@@ -1,6 +1,6 @@
 # The AI Initiative
 
 
-**Stop letting AI do the thinking**
+**Give the admin to the machine, keep the teaching**
 
 Thomas Landy

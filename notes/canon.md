@@ -6,7 +6,7 @@ Facts, figures and terms that appear in more than one place. If you change one, 
 
 ## Book
 
-- Working title: *The AI Initiative*, subtitle *Stop letting AI do the thinking* (confirm with author before drafting).
+- Working title: *The AI Initiative*, subtitle *Give the admin to the machine, keep the teaching* (agreed in principle 15 December 2026; confirm final wording). The earlier subtitle *Stop letting AI do the thinking* and its student-learning thesis are retired; the old draft is in `notes/salvage/`.
 - Book 1 is *The Initiative Initiative: Stop doing the learning for students* (last full text at commit 77954a0).
 - Book 2 is *The Last New Initiative: Stop doing the thinking for teachers* (`SLT_Book` branch). This book stands on its own and does not require the reader to have read Book 1 or Book 2.
 - Book 1 chapters cited here: chapter 2 (resource paradox), chapter 5 (AI rule and autumn marking dilemma), chapter 6 (teacher time table), chapter 7 (three-sided charter), chapter 10 (build term and video test), chapter 12 (beyond college and workplace learning), chapter 13 (model in other subjects), appendix B (the charter).
@@ -15,20 +15,17 @@ Facts, figures and terms that appear in more than one place. If you change one, 
 
 | Term | Meaning | Defined in |
 |---|---|---|
-| the sticky-note line | "Stop letting AI do the thinking." Returns at the end of each chapter. | introduction |
-| the Thinking Test | Before any AI use, ask: what thinking is being removed, and does the person need to do that thinking to learn or decide? | ch04, appendix A |
-| mechanical friction vs learning friction | Mechanical friction (formatting, drafting variations, hunting examples) can be speeded up; learning friction (retrieval, structuring an argument, diagnosing misconceptions) must stay human. | ch04 |
-| ask, close, prove | The student's AI commitment: ask AI to quiz or explain, close the chat, prove understanding cold and out loud. Expands Book 1's `close it and prove it`. | ch04, ch06, appendix B |
-| draft, verify, own | The teacher's AI commitment: draft mechanical materials faster, verify every fact and spec link, own curriculum judgement and diagnostic reading of student work. | ch04, ch05, appendix C |
-| bound, train, verify | The institution's AI commitment: set plain-English boundaries, protect time for training, verify real workload and learning impact instead of vendor claims. | ch04, ch09, appendix E |
-| the AI rule | "The AI asks the questions, the student gives the answers." Carried forward directly from Book 1 chapter 5 and appendix B. | introduction, ch06 |
-| the crutch effect | Performing higher while holding an AI tool and dropping below baseline when the tool is removed. | ch02 |
-| the Check-In Viva | Two-minute random oral explain-back on a piece of submitted or portfolio evidence during the weekly check-in. Replaces detector policing. | ch03, ch06, ch07 |
-| Teacher Verification Rule | Never place unverified AI output in front of students, and never paste student personal data into consumer AI tools. The author's record shows the second half broken (CD 7.9); chapters must not present the rule as always kept. | ch05, ch08 |
-| the Hallucination Test | Ten-minute week-one live demo: run a real specification question through an AI in front of the class and compare it against the actual mark scheme and examiner report so students spot its errors. Parallel to Book 1's video test. | ch11, ch14 |
-| the Junior Competence Paradox | Employers automate entry-level work yet still need staff with enough domain knowledge to check, critique and take responsibility for AI outputs. | ch12 |
-| five-question vendor screen | Five blunt procurement checks before a college buys any AI platform (problem solved, data/GDPR, evidence, workload subtracted, exit cost). | ch09, appendix E |
-| three sides | Students, teachers, institution. Carried from Book 1. In this book they are presented teachers first, then students, then institution, because that is the order of the author's evidence. | introduction, ch04 |
+| the line | "Give the machine the admin. Keep the teaching." Returns at the end of each chapter. | introduction |
+| admin | Work that surrounds teaching with no judgement about a student in it: communication, data, scheduling, paperwork, partners, and prep that behaves like admin (see `notes/drafting-prompt.md`). | introduction, ch03 |
+| the teaching | Every judgement about what a student needs: what to teach and in what order, judging work, feedback, model answers, hard conversations. | ch03 |
+| the three questions | Before handing a task to AI: What judgement is in this task? Who is harmed if it is wrong? Can I check it faster than I could do it? | ch03, appendix A |
+| the checking bill | The time and knowledge it takes to verify what the AI produced. Runs both ways: the AI also catches the teacher's errors. | ch10 |
+| Teacher Verification Rule | Never put unverified AI output in front of students, parents or managers, and never put student personal data into a consumer AI tool. The author's record shows the second half broken (CD 7.9); never present the rule as always kept. | ch10, ch11 |
+| the Junior Competence Paradox | You can only check what you already know. Applied first to the teacher, then to employers automating entry-level work. | ch10, ch08 |
+| the Check-In Viva | Two-minute oral explain-back on a piece of student work. Used only in chapter 12. | ch12 |
+| five-question vendor screen | Five checks before a college buys any AI platform (problem solved, data and UK GDPR, evidence, workload removed, exit cost). | ch13, appendix D |
+
+Retired with the old thesis (do not use unless a brief asks): the Thinking Test, mechanical versus learning friction, `ask, close, prove`, `draft, verify, own`, `bound, train, verify`, the crutch effect, the Hallucination Test, three sides.
 
 ## Author
 
@@ -38,7 +35,7 @@ Facts, figures and terms that appear in more than one place. If you change one, 
 
 ## Book 1 figures used here (must match Book 1 canon)
 
-**Do not cite these until the author supplies the original pilot records.** `notes/author-ai-evidence-claude-and-drive.md` section 3.16: these figures first appear in the reachable record as an AI's labelled invented examples, which the author then confirmed as matching his data. No original records were found. See ch10 brief.
+**Do not cite these until the author supplies the original pilot records.** `notes/author-ai-evidence-claude-and-drive.md` section 3.16: these figures first appear in the reachable record as an AI's labelled invented examples, which the author then confirmed as matching his data. No original records were found. See ch14 brief.
 
 - Pilot: first-year BTEC Business group of eighteen students, one unit, one term (January to Easter).
 - Build took about eighteen hours for one unit, over about six weeks.
@@ -72,17 +69,18 @@ Do not blur confidence levels or promote inferred items to confirmed facts.
 
 ## Open items (unverified or not yet done)
 
-- Confirm working title (*The AI Initiative*) and subtitle (*Stop letting AI do the thinking*) with the author.
+- Confirm final subtitle wording (*Give the admin to the machine, keep the teaching*).
+- Author's weekly time log (four to six weeks, appendix C) for chapter 14. Without it the book makes no hours-saved claims.
 - Author evidence gaps from `notes/author-ai-evidence-log.md` (college M365, VLE, AI tool histories and local machine not yet searched):
   - Confirm whether the T-Level lesson quiz 1/3/6/12-mark model answers were AI-drafted (CD 4a: probably, from the podcast transcript; tool not confirmed).
   - Confirm whether the BTEC Unit 1 worksheet wording ("do not use any version of AI, including Grammerly") is the author's or the department's (CD 4b: probably a department template he adapted).
   - Confirm whether students used the December 2024 NotebookLM T-Level audio episodes and whether any student feedback exists (CD 4c: no evidence; separate revision-site podcasts were set for a student in December 2026).
   - Confirm whether the `Lesson Plan 2526` to `2526_b` sequence was AI-assisted, and whether the E3/E6/E7 AI-generated SOW was edited and taught live.
   - Clarify to what extent (if any) AI was used when drafting Book 1's original Word manuscript or Book 2's outline docx.
-- Decide how the book tells CD 7.9 (student personal data given to a consumer AI tool) before ch05 and ch08 are drafted.
-- Author's classroom AI pilot / trial data (ch05 time log, ch10 trial results and what did not work, ch11 worked Hallucination Test transcript): not yet gathered. Do not invent numbers or results.
-- Employer interviews or quotes on the Junior Competence Paradox and T-Level placement AI expectations (ch12, ch13): not yet done.
+- Decide how the book tells CD 7.9 (student personal data given to a consumer AI tool) before ch07 (references and access arrangements section) and ch11 are drafted.
+- Author's classroom AI pilot / trial data (ch14 time log): not yet gathered. Do not invent numbers or results.
+- Employer interviews or quotes on the Junior Competence Paradox and T-Level placement AI expectations (ch08): not yet done.
 - Foreword: not yet commissioned.
-- Verify current UK regulatory guidance citations before drafting ch03, ch07, ch08 and ch09: JCQ *AI Use in Assessments: Protecting the Integrity of Qualifications* (latest edition), DfE generative AI guidance for schools and colleges, DfE *Keeping Children Safe in Education* filtering and monitoring expectations, Ofqual approach to AI in qualifications, and ICO / UK GDPR guidance for education.
-- Verify empirical research citations before citing in ch02, ch03, ch08 and ch10: Bastani et al. (Wharton/UPenn high-school maths GPT tutoring "crutch" study), Liang et al. (Stanford false-positive bias in GPT detectors for non-native English writers), Weber-Wulff et al. (AI text detector accuracy evaluation), Sweller (cognitive load theory), Bjork (desirable difficulties), Roediger and Karpicke (testing effect), and any recent EEF or UK FE AI evaluation reports.
+- Verify current UK regulatory guidance citations before drafting ch07, ch11, ch12 and ch13: JCQ *AI Use in Assessments: Protecting the Integrity of Qualifications* (latest edition), DfE generative AI guidance for schools and colleges, DfE *Keeping Children Safe in Education* filtering and monitoring expectations, Ofqual approach to AI in qualifications, and ICO / UK GDPR guidance for education.
+- Verify empirical research citations before citing in ch01, ch12 and ch14 (and teacher workload surveys and EEF trials for ch01 and ch14): Bastani et al. (Wharton/UPenn high-school maths GPT tutoring "crutch" study), Liang et al. (Stanford false-positive bias in GPT detectors for non-native English writers), Weber-Wulff et al. (AI text detector accuracy evaluation), Sweller (cognitive load theory), Bjork (desirable difficulties), Roediger and Karpicke (testing effect), and any recent EEF or UK FE AI evaluation reports.
 - Prune unused Book 1 entries from `manuscript/references.md` once chapters are drafted.

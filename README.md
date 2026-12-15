@@ -1,6 +1,6 @@
 # The AI Initiative
 
-*Stop letting AI do the thinking* (working title), by Thomas Landy. The AI-in-education companion to *The Initiative Initiative*. Target 30,000 to 35,000 words.
+*Give the admin to the machine, keep the teaching* (working title), by Thomas Landy. A book about cutting teachers' admin with AI, built on the author's own AI use. Drafting follows `notes/drafting-prompt.md`. Target 30,000 to 35,000 words.
 
 This branch (`AI_Book`) holds the AI-in-education book only, branched from Book 1 (`77954a0`). The manuscript lives in `manuscript/`, one file per chapter, in the reading order set by `book.txt`. See `CLAUDE.md` for structure and house style, `notes/outline.md` for what each chapter argues, `notes/evidence-map.md` for which parts of the author's record lead each chapter, and `notes/canon.md` for facts and terms that must agree.
 
@@ -27,48 +27,48 @@ Status values: Brief only, In progress, First draft, Revised, Final.
 
 | Section | File | Status | Notes |
 |---|---|---|---|
-| Foreword | `01-foreword.md` | Brief only | Not yet commissioned (74 words) |
-| Introduction: The fastest shortcut in the room | `02-introduction.md` | First draft | 1,922 words |
-| Ch 1. Panic, hype, and the next September initiative | `ch01-panic-and-hype.md` | First draft | 2,093 words |
-| Ch 2. The cognitive offloading trap | `ch02-the-thinking-trap.md` | First draft | 1,964 words |
-| Ch 3. Why catching them does not work | `ch03-why-detectors-fail.md` | First draft | 2,293 words |
-| Ch 4. The thinking test: Friction in the right place | `ch04-the-thinking-test.md` | First draft | 1,981 words |
-| Ch 5. Draft, verify, own: What the teacher does and stops doing | `ch05-what-the-teacher-does.md` | First draft | 3,197 words; review section 7 data-handling disclosure with DPO |
-| Ch 6. Ask, close, prove: What the student does | `ch06-what-the-student-does.md` | First draft | 1,982 words; student evidence remains thin, see `notes/evidence-map.md` |
-| Ch 7. Proof without policing: Redesigning assessment | `ch07-redesigning-assessment.md` | First draft | 2,307 words |
-| Ch 8. Equity, SEND, EAL, and safeguarding | `ch08-equity-send-and-safeguarding.md` | First draft | 2,124 words; review section 5 data-handling disclosure with DPO |
-| Ch 9. Bound, train, verify: What leaders and colleges must own | `ch09-what-institutions-must-own.md` | First draft | 1,907 words |
-| Ch 10. What we know, what we don't, and how to pilot it | `ch10-what-the-evidence-actually-shows.md` | First draft | 2,303 words; Book 1 pilot figures withheld pending raw records |
-| Ch 11. The first term: Setting the rules and building the habit | `ch11-the-first-term-with-ai.md` | First draft | 1,922 words |
-| Ch 12. Beyond college: Work, recruitment, and the junior paradox | `ch12-beyond-college-and-the-junior-paradox.md` | First draft | 1,790 words |
-| Ch 13. Talking to students, parents, and employers | `ch13-talking-to-students-parents-and-employers.md` | First draft | 1,733 words |
-| Ch 14. Hard questions from the staff room and SLT table | `ch14-hard-questions-from-the-staff-room.md` | First draft | 1,933 words |
-| Conclusion: Keep the thinking human | `90-conclusion.md` | First draft | 789 words |
-| Appendix A. The thinking test and classroom AI rules | `appendix-a-the-thinking-test.md` | First draft | 429 words |
-| Appendix B. Student prompt patterns for ask, close, prove | `appendix-b-student-prompt-patterns.md` | First draft | 634 words |
-| Appendix C. Teacher workflow cards for draft, verify, own | `appendix-c-teacher-workflow-cards.md` | First draft | 703 words |
-| Appendix D. Assessment redesign and JCQ compliance checklist | `appendix-d-assessment-redesign-checklist.md` | First draft | 387 words |
-| Appendix E. One-page college AI policy template and vendor audit | `appendix-e-college-ai-policy-and-vendor-audit.md` | First draft | 415 words |
-| Appendix F. One-term AI pilot and measurement plan | `appendix-f-pilot-measurement-plan.md` | First draft | 351 words |
-| References | `references.md` | First draft | 32 verified entries, pruned to 1-to-1 parity with citations |
+| Foreword | `01-foreword.md` | Brief only | |
+| Introduction: The fastest shortcut in the room | `02-introduction.md` | Brief only | Old draft text in `notes/salvage/` |
+| Chapter 1. Where the week goes | `ch01-where-the-week-goes.md` | Brief only | Old draft text in `notes/salvage/` |
+| Chapter 2. A year of handing it over | `ch02-a-year-of-handing-it-over.md` | Brief only | Old draft text in `notes/salvage/` |
+| Chapter 3. Give it the admin, keep the teaching | `ch03-give-it-the-admin-keep-the-teaching.md` | Brief only | Old draft text in `notes/salvage/` |
+| Chapter 4. Email and letters | `ch04-email-and-letters.md` | Brief only | Old draft text in `notes/salvage/` |
+| Chapter 5. Mark books, grades and data | `ch05-mark-books-and-data.md` | Brief only | Old draft text in `notes/salvage/` |
+| Chapter 6. Calendars, timetables and dates | `ch06-calendars-timetables-and-dates.md` | Brief only | Old draft text in `notes/salvage/` |
+| Chapter 7. Reports, forms and paperwork | `ch07-reports-forms-and-paperwork.md` | Brief only | Old draft text in `notes/salvage/` |
+| Chapter 8. Placements and employers | `ch08-placements-and-employers.md` | Brief only | Old draft text in `notes/salvage/` |
+| Chapter 9. Prep that behaves like admin | `ch09-prep-that-behaves-like-admin.md` | Brief only | Old draft text in `notes/salvage/` |
+| Chapter 10. The checking bill | `ch10-the-checking-bill.md` | Brief only | Old draft text in `notes/salvage/` |
+| Chapter 11. Student data | `ch11-student-data.md` | Brief only | Old draft text in `notes/salvage/` |
+| Chapter 12. Where admin touches students | `ch12-where-admin-touches-students.md` | Brief only | Old draft text in `notes/salvage/` |
+| Chapter 13. What the college must provide | `ch13-what-the-college-must-provide.md` | Brief only | Old draft text in `notes/salvage/` |
+| Chapter 14. Measuring it | `ch14-measuring-it.md` | Brief only | Old draft text in `notes/salvage/` |
+| Conclusion: Keep the teaching | `90-conclusion.md` | Brief only | Old draft text in `notes/salvage/` |
+| Appendix A. Admin prompt cards | `appendix-a-admin-prompt-cards.md` | Brief only | Old draft text in `notes/salvage/` |
+| Appendix B. Checking checklist | `appendix-b-checking-checklist.md` | Brief only | Old draft text in `notes/salvage/` |
+| Appendix C. Weekly time log | `appendix-c-weekly-time-log.md` | Brief only | Old draft text in `notes/salvage/` |
+| Appendix D. One-page college AI policy | `appendix-d-one-page-college-ai-policy.md` | Brief only | Old draft text in `notes/salvage/` |
+| References | `references.md` | From first draft, not yet pruned | |
 
 ## Open items
 
-- **Author review on ch05 section 7 and ch08 section 5:** Both sections are drafted with candid, anonymised framing on personal data and consumer AI tools (`notes/author-ai-evidence-claude-and-drive.md` section 7.9) without naming students or identifiable incidents. Check the college's data protection position and confirm exact wording before publication.
-- **Author decision on Book 1 pilot figures (`ch10` section 3):** Ch 10 withholds Book 1's pilot figures rather than citing unverified numbers (`notes/author-ai-evidence-claude-and-drive.md` section 3.16). Supply original college pilot records if you want those numbers restored, or keep the current honest framing.
-- Confirm working title (*The AI Initiative*) and subtitle (*Stop letting AI do the thinking*) with the author.
+- **Author decision before drafting ch11 and the references and access arrangements section of ch07:** how, and whether, the book tells the record of student personal data given to a consumer AI tool (`notes/author-ai-evidence-claude-and-drive.md` section 7.9). The old draft framed it candidly (`notes/salvage/old-ch05-what-the-teacher-does.md`, `old-ch08-equity-send-and-safeguarding.md`). Check the college's data protection position first.
+- **Book 1 pilot figures:** not cited (`notes/author-ai-evidence-claude-and-drive.md` section 3.16). Supply original pilot records if you want them restored.
+- Confirm final subtitle wording (*Give the admin to the machine, keep the teaching*).
+- **Author input:** a weekly time log for four to six weeks (appendix C) for chapters 10 and 14, and his own account of a typical week for chapter 1.
 - Unresolved author evidence questions from `notes/author-ai-evidence-log.md` and `notes/author-ai-evidence-claude-and-drive.md` (college M365, VLE, Claude project chats, full ChatGPT transcripts and local machine not yet searched):
   - Confirm whether the T-Level lesson quiz 1/3/6/12-mark model answers were AI-drafted (CD 4a: probably, from the podcast transcript).
   - Confirm whether the BTEC Unit 1 "do not use any version of AI, including Grammerly" worksheet wording is the author's or the department's (CD 4b: probably a department template he adapted).
   - Confirm whether students used the December 2024 NotebookLM T-Level audio episodes, and whether any student feedback exists (CD 4c: no evidence found).
   - Confirm whether the BTEC Unit 1 `Lesson Plan 2526` to `2526_b` drafts were AI-assisted, and whether the T-Level E3/E6/E7 AI-generated SOW and ChatGPT-generated prep files (Sports Direct organisation chart, Sandpiper Bay text and illustration) were verified and used in class.
-- Optional author additions for revision pass: one concrete commercial software rollout anecdote for ch01, a live classroom transcript of the Hallucination Test for ch11, real teacher time logs / one-term pilot data for ch05 and ch10, and structured interviews with local T-Level placement employers for ch12.
+- Optional author additions: one concrete commercial rollout anecdote for ch01 (admin in a big organisation), and interviews with local T-Level placement employers for ch08.
 - Foreword: not yet commissioned.
 
 ## Log
 
 Newest first. One line per task: date, branch, what changed.
 
+- 2026-12-15, `ai-admin-restructure`: Restructured the book around cutting teachers' admin (four parts, 14 chapters, 4 appendices; new subtitle). Moved the first full draft to `notes/salvage/`. New briefs and section plans for every chapter (about 34,900 words). Added `notes/drafting-prompt.md`. Rewrote `notes/outline.md` and `notes/evidence-map.md`; updated `CLAUDE.md`, `notes/canon.md`, `book.txt`, the title page and open items.
 - 2026-12-15, `AI_Book`: Added Lulu A5 print compiler (`scripts/lulu_a5.py` and `scripts/build-lulu-a5.sh`) and compiled 144-page print-ready A5 PDFs (no-bleed 148mm x 210mm and full-bleed 154.35mm x 216.35mm) with 100 per cent embedded fonts, mirrored gutter margins, single-page TOC, and headerless chapter openers.
 - 2026-12-15, `AI_Book`: Merged `ai-evidence-led-structure` (`9df1a39`), verified all 32 external academic and UK regulatory citations (Bastani et al. 2025, Liang et al. 2023, Weber-Wulff et al. 2023, JCQ 2025a/b, DfE 2025/2026a-c, Ofqual 2026a/b, Ofsted 2025, ICO 2023, EEF 2024/2026, plus cognitive science and vocational sources), pruned `manuscript/references.md` to 1-to-1 parity, and wrote the complete first draft across Introduction, Chapters 1 to 14, Conclusion, and Appendices A to F (~35,200 prose words). Passed `scripts/check.sh` and built `build/book.md`.
 - 2026-12-15, `ai-evidence-led-structure`: Added a section-by-section plan and word budget to every chapter, the introduction, conclusion and appendices, and a budget table in `notes/outline.md` (about 34,600 words total).
